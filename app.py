@@ -27,6 +27,8 @@ CARD = '#242424'
 # 字号档位（默认第 3 档，偏大一档）
 SCALE_PRESETS = [1.0, 1.15, 1.3, 1.45, 1.62]
 SCALE = [1.3]
+# 音标体系：'kk' 只看 KK（美式）/ 'dj' 只看 DJ（英式）/ 'both' 两个都看
+PHON = ['both']
 DPI = [1.0]      # 系统缩放系数（150% -> 1.5），由 main() 在 Tk() 之后填入
 
 
@@ -53,12 +55,18 @@ def fonts():
         'big':   ('Microsoft YaHei UI', _sz(22), 'bold'),
         'word':  ('Consolas', _sz(42), 'bold'),
         'kk':    ('Consolas', _sz(28), 'bold'),
+        'kkdj':  ('Consolas', _sz(22)),
         'pos':   ('Microsoft YaHei UI', _sz(26), 'bold'),
         'ex':    ('Microsoft YaHei UI', _sz(19)),
         'exkk':  ('Consolas', _sz(17)),
         'en':    ('Consolas', _sz(19), 'bold'),
         'who':   ('Microsoft YaHei UI', _sz(16), 'bold'),
     }
+
+
+def font_entry():
+    """听写输入框的字体（等宽，输入英文好认）"""
+    return ('Consolas', _sz(20))
 
 
 def load_json(p, default):
@@ -129,6 +137,8 @@ class App:
         self.settings = load_json(SETTINGS_FILE, {})
         if self.settings.get('scale') in SCALE_PRESETS:
             SCALE[0] = self.settings['scale']
+        if self.settings.get('phon') in ('kk', 'dj', 'both'):
+            PHON[0] = self.settings['phon']
 
         root.title('KK 音标英语训练台')
 
@@ -167,10 +177,21 @@ class App:
         self.queue = []
         self.idx = 0
         self.revealed = False
+        self.dictation = False
 
         self.build_ui()
         self.reload_bank()
         self.apply_fonts()
+
+    def toggle_phon(self):
+        """KK → DJ → 双，循环切换"""
+        order = ['kk', 'dj', 'both']
+        i = order.index(PHON[0]) if PHON[0] in order else 2
+        PHON[0] = order[(i + 1) % len(order)]
+        self.settings['phon'] = PHON[0]
+        save_json(SETTINGS_FILE, self.settings)
+        self.phon_btn.config(text='音标: ' + {'kk': 'KK', 'dj': 'DJ', 'both': '双'}[PHON[0]])
+        self.show_card()
 
     # ---- 字号 ----
     def bump_scale(self, delta):
@@ -248,6 +269,11 @@ class App:
                            bg=CARD, fg=FG, relief='flat', cursor='hand2', width=3),
                  'body').pack(side='right', padx=2)
 
+        self.phon_btn = tk.Button(top, text='音标: ' + {'kk': 'KK', 'dj': 'DJ', 'both': '双'}[PHON[0]],
+                                  font=f['small'], bg=CARD, fg=MUTED,
+                                  relief='flat', cursor='hand2', command=self.toggle_phon)
+        self.phon_btn.pack(side='right', padx=(10, 0))
+
         self.stat = tk.Label(top, text='', font=f['small'], bg=BG, fg=MUTED)
         self.reg(self.stat, 'small').pack(side='right', padx=20)
 
@@ -290,24 +316,31 @@ class App:
         self._font_binds.append((self.cat_box, 'body'))
         self._combo_popdown_fix(self.cat_box)
 
-        # 主按钮
-        self.reg(tk.Button(bar, text='▶ 下一个', bg=ACC, fg='#111', relief='flat',
+        # 左侧：学词用的主按钮组
+        left_grp = tk.Frame(bar, bg=BG)
+        left_grp.pack(side='left')
+        self.reg(tk.Button(left_grp, text='▶ 下一个', bg=ACC, fg='#111', relief='flat',
                            command=self.next_card, cursor='hand2',
-                           activebackground='#fff'), 'body').pack(side='left', padx=10)
-        self.reg(tk.Button(bar, text='✔ 已会', bg=CARD, fg=FG, relief='flat',
-                           command=self.mark_known, cursor='hand2'), 'body').pack(side='left')
-        self.reg(tk.Button(bar, text='🔊 慢速', bg=CARD, fg=FG, relief='flat',
-                           command=self.say_slow, cursor='hand2'), 'body').pack(side='left', padx=8)
-        self.reg(tk.Button(bar, text='↺ 复习', bg=CARD, fg=MUTED, relief='flat',
-                           command=self.review_marked, cursor='hand2'), 'body').pack(side='left')
+                           activebackground='#fff'), 'body').pack(side='left', padx=(10, 0))
+        self.reg(tk.Button(left_grp, text='✔ 已会', bg=CARD, fg=FG, relief='flat',
+                           command=self.mark_known, cursor='hand2'), 'body').pack(side='left', padx=(8, 0))
+        self.reg(tk.Button(left_grp, text='🔊 慢速', bg=CARD, fg=FG, relief='flat',
+                           command=self.say_slow, cursor='hand2'), 'body').pack(side='left', padx=(8, 0))
+        self.reg(tk.Button(left_grp, text='↺ 复习', bg=CARD, fg=MUTED, relief='flat',
+                           command=self.review_marked, cursor='hand2'), 'body').pack(side='left', padx=(8, 0))
+        self.dict_btn = tk.Button(left_grp, text='✍ 听写', bg=CARD, fg=FG, relief='flat',
+                                  cursor='hand2', command=self.toggle_dictation)
+        self.reg(self.dict_btn, 'body').pack(side='left', padx=(8, 0))
 
-        # 用的是「省事」设计：导入/导出做成两个小按钮，不占主位
-        self.reg(tk.Button(bar, text='⬇ 导入词表', bg=CARD, fg=FG, relief='flat',
-                           command=self.import_words, cursor='hand2'), 'body'
-                 ).pack(side='right')
-        self.reg(tk.Button(bar, text='⬆ 导出', bg=CARD, fg=MUTED, relief='flat',
-                           command=self.export_words, cursor='hand2'), 'body'
-                 ).pack(side='right', padx=(0, 8))
+        # 右侧：词库管理，跟学习按钮分隔开
+        right_grp = tk.Frame(bar, bg=BG)
+        right_grp.pack(side='right')
+        self.reg(tk.Button(right_grp, text='⬆ 导出', bg=CARD, fg=MUTED, relief='flat',
+                           command=self.export_words, cursor='hand2'), 'body').pack(side='right')
+        self.reg(tk.Button(right_grp, text='⬇ 导入词表', bg=CARD, fg=FG, relief='flat',
+                           command=self.import_words, cursor='hand2'), 'body').pack(side='right', padx=(0, 8))
+        # 中间一根竖线分隔「学习」和「词库」
+        tk.Frame(bar, bg=LINE, width=1).pack(side='right', fill='y', padx=(0, 12))
 
 
         # 卡片 = 可滚动容器，字号调多大都不会把内容挤出窗口
@@ -334,7 +367,10 @@ class App:
         self.word_lbl.pack(pady=(22, 4))
 
         self.kk_lbl = self.reg(tk.Label(card, text='', bg=CARD, fg=ACC), 'kk')
-        self.kk_lbl.pack(pady=(0, 6))
+        self.kk_lbl.pack(pady=(0, 0))
+
+        self.dj_lbl = self.reg(tk.Label(card, text='', bg=CARD, fg=MUTED), 'kkdj')
+        self.dj_lbl.pack(pady=(0, 6))
 
         self.mask_btn = tk.Button(card, text='点击 / 按 Enter 显示释义  ▼', bg=CARD, fg=MUTED,
                                   relief='flat', cursor='hand2', command=self.reveal)
@@ -373,6 +409,21 @@ class App:
                            highlightbackground=LINE, highlightthickness=1, cursor='hand2',
                            command=self.say_example_slow), 'body').pack(side='left', padx=6)
 
+        # ---- 听写模式：只放音，输入单词 ----
+        self.dict_bar = tk.Frame(card, bg=CARD)
+        self.dict_tip = self.reg(tk.Label(self.dict_bar, text='听发音，打出单词：', bg=CARD, fg=MUTED), 'body')
+        self.dict_tip.pack(side='left', padx=(0, 8))
+        self.dict_var = tk.StringVar()
+        self.dict_entry = tk.Entry(self.dict_bar, textvariable=self.dict_var,
+                                   font=font_entry(), bg='#2f2f2f', fg=FG,
+                                   insertbackground=FG, relief='flat', width=22)
+        self.dict_entry.pack(side='left', ipady=6, padx=(0, 8))
+        self.dict_entry.bind('<Return>', lambda e: self.check_dictation())
+        self.reg(tk.Button(self.dict_bar, text='检查', bg=ACC, fg='#111', relief='flat',
+                           command=self.check_dictation, cursor='hand2'), 'body').pack(side='left')
+        self.dict_result = self.reg(tk.Label(self.dict_bar, text='', bg=CARD, fg=ACC), 'body')
+        self.dict_result.pack(side='left', padx=(12, 0))
+
         self.root.bind('<space>', lambda e: self._key_next(e))
         self.root.bind('<Return>', lambda e: self._key_enter())
         self.root.bind('<Right>', lambda e: self.mark_known())
@@ -407,6 +458,23 @@ class App:
             return ''
         return self.queue[self.idx % len(self.queue)]['word']
 
+    def _show_phon(self, kk, dj):
+        """按当前音标体系显示：kk / dj / both（默认两个都显示）"""
+        mode = PHON[0]
+        if mode == 'kk':
+            self.kk_lbl.config(text=kk or '')
+            self.dj_lbl.pack_forget()
+        elif mode == 'dj':
+            self.kk_lbl.config(text=dj or '')
+            self.dj_lbl.pack_forget()
+        else:
+            self.kk_lbl.config(text=kk or '')
+            if dj and dj != kk:
+                self.dj_lbl.config(text='英 ' + dj)
+                self.dj_lbl.pack(pady=(0, 6), after=self.kk_lbl)
+            else:
+                self.dj_lbl.pack_forget()
+
     def show_card(self):
         known = set(self.prog.get('known', []))
         total = len(self.words)
@@ -415,6 +483,8 @@ class App:
         if not self.queue:
             self.word_lbl.config(text='词库已清空 🎉')
             self.kk_lbl.config(text='')
+            self.dj_lbl.pack_forget()
+            self.dict_bar.pack_forget()
             self.pos_lbl.config(text='去「表达 + 写作」继续吧')
             self.tip_lbl.config(text='')
             self.ex_lbl.config(text='')
@@ -423,16 +493,64 @@ class App:
             return
         w = self.queue[self.idx % len(self.queue)]
         self.revealed = False
-        self.word_lbl.config(text=w['word'])
-        self.kk_lbl.config(text=w.get('kk', ''))
+        self._show_phon(w.get('kk', ''), w.get('dj', ''))
+        if self.dictation:
+            # 听写：单词和音标都藏起来，只留输入框
+            self.word_lbl.config(text='♪ 听写')
+            self.kk_lbl.config(text='')
+            self.dj_lbl.pack_forget()
+            self.mask_btn.config(text='')
+            for lbl in (self.pos_lbl, self.tip_lbl, self.ex_lbl, self.ex_kk):
+                lbl.config(text='')
+                lbl.pack_forget()
+            self.dict_bar.pack(pady=(10, 14), before=self._btn_row)
+            self.dict_var.set('')
+            self.dict_result.config(text='')
+            self.dict_entry.focus_set()
+            self.say(self.cur_word(), False)
+        else:
+            self.dict_bar.pack_forget()
+            self.word_lbl.config(text=w['word'])
         for lbl in (self.pos_lbl, self.tip_lbl, self.ex_lbl, self.ex_kk):
             lbl.config(text='')
             lbl.pack_forget()
-        self.mask_btn.config(text='点击 / 按 Enter 显示释义  ▼')
+        if self.dictation:
+            self.mask_btn.config(text='')
+            self.mask_btn.pack_forget()
+        else:
+            self.mask_btn.config(text='点击 / 按 Enter 显示释义  ▼')
+            self.mask_btn.pack(pady=(2, 0), before=self._btn_row)
         try:
             self._card_canvas.yview_moveto(0)
         except Exception:
             pass
+
+    def toggle_dictation(self):
+        """开/关听写模式。开=只放音、打字；关=恢复正常卡片。"""
+        self.dictation = not self.dictation
+        self.dict_btn.config(bg=ACC if self.dictation else CARD,
+                             fg='#111' if self.dictation else FG)
+        if self.dictation:
+            self.say(self.cur_word(), False)
+        self.show_card()
+
+    def check_dictation(self):
+        """检查听写答案：对了标绿、错了给正确拼写。"""
+        if not self.queue:
+            return
+        w = self.queue[self.idx % len(self.queue)]
+        ans = self.dict_var.get().strip().lower()
+        right = str(w.get('word', '')).strip().lower()
+        if not ans:
+            self.dict_result.config(text='先打点什么')
+            return
+        if ans == right:
+            self.dict_result.config(text='✔ 对了', fg='#7dd97d')
+            self.root.after(350, self.next_card)
+        else:
+            self.dict_result.config(text='✘ 是 ' + w.get('word', ''), fg='#ff8a8a')
+            if not self.revealed:
+                self.revealed = True
 
     def reveal(self):
         if not self.queue or self.revealed:

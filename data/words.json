@@ -7,7 +7,8 @@
   "tip": "转折。比 but 正式，陈述观点时用",
   "example": "However, the data tells a different story.",
   "example_zh": "然而，数据讲的是另一个故事。",
-  "example_kk": "haʊˈɛvɚ ˈdætə tɛlz ˈdɪfrənt ˈstɔrɪ"
+  "example_kk": "haʊˈɛvɚ ˈdætə tɛlz ˈdɪfrənt ˈstɔrɪ",
+  "dj": "haʊˈevə"
  },
  {
   "word": "although",
@@ -17,7 +18,8 @@
   "tip": "让步。前半句让一步，后半句才是重点",
   "example": "Although it's cheap, it works well.",
   "example_zh": "虽然便宜，但很好用。",
-  "example_kk": "ɔlˈðo ɪts tʃip ɪt wɝks wɛl"
+  "example_kk": "ɔlˈðo ɪts tʃip ɪt wɝks wɛl",
+  "dj": "ɔːlˈðəʊ"
  },
  {
   "word": "therefore",
@@ -27,7 +29,8 @@
   "tip": "结论。前面给原因，后面给结论",
   "example": "The sample was too small. Therefore, the result is unreliable.",
   "example_zh": "样本太小，因此结论不可靠。",
-  "example_kk": "ˈsæmp(ə)l wɑz tu smɔl ˈðɛrfɔr rɪˈzʌlt ɪz ˌʌnrɪˈlaɪəb(ə)l"
+  "example_kk": "ˈsæmp(ə)l wɑz tu smɔl ˈðɛrfɔr rɪˈzʌlt ɪz ˌʌnrɪˈlaɪəb(ə)l",
+  "dj": "ˈðeəfɔː"
  },
  {
   "word": "meanwhile",
@@ -37,7 +40,8 @@
   "tip": "两条线并行时用",
   "example": "Prices went up. Meanwhile, wages stayed flat.",
   "example_zh": "物价涨了，与此同时工资没动。",
-  "example_kk": "ˈpraɪsɪz wɛnt ʌp ˈminwaɪl ˈwedʒɪz sted flæt"
+  "example_kk": "ˈpraɪsɪz wɛnt ʌp ˈminwaɪl ˈwedʒɪz sted flæt",
+  "dj": "ˈmiːnwaɪl"
  },
  {
   "word": "otherwise",
@@ -47,7 +51,8 @@
   "tip": "警告后果：前面是建议，后面是不照做的结果",
   "example": "Write it down, otherwise you'll forget.",
   "example_zh": "写下来，否则你会忘。",
-  "example_kk": "raɪt ɪt daʊn ˈʌðɚwaɪz jʊl fɚˈɡɛt"
+  "example_kk": "raɪt ɪt daʊn ˈʌðɚwaɪz jʊl fɚˈɡɛt",
+  "dj": "ˈʌðəwaɪz"
  },
  {
   "word": "besides",
@@ -57,7 +62,8 @@
   "tip": "追加一条理由，语气比 moreover 轻松",
   "example": "I don't want to go. Besides, it's raining.",
   "example_zh": "我不想去。再说还下着雨。",
-  "example_kk": "aɪ dont wɑnt tɪ ɡo bɪˈsaɪdz ɪts ˈrenɪŋ"
+  "example_kk": "aɪ dont wɑnt tɪ ɡo bɪˈsaɪdz ɪts ˈrenɪŋ",
+  "dj": "bɪˈsaɪdz"
  },
  {
   "word": "in fact",
@@ -67,7 +73,8 @@
   "tip": "纠正对方的预期，比 actually 略书面",
   "example": "It's not hard. In fact, it's quite simple.",
   "example_zh": "这不难。其实挺简单。",
-  "example_kk": "ɪts nɑt hɑrd ɪn fækt ɪts kwaɪt ˈsɪmp(ə)l"
+  "example_kk": "ɪts nɑt hɑrd ɪn fækt ɪts kwaɪt ˈsɪmp(ə)l",
+  "dj": "ɪn fækt"
  },
  {
   "word": "as long as",
@@ -77,7 +84,8 @@
   "tip": "提条件：条件满足就成立",
   "example": "As long as you stay calm, you'll be fine.",
   "example_zh": "只要你保持冷静就没问题。",
-  "example_kk": "ɛz lɔŋ ɛz ju ste kɑm jʊl bi faɪn"
+  "example_kk": "ɛz lɔŋ ɛz ju ste kɑm jʊl bi faɪn",
+  "dj": "æz; əz lɒŋ æz; əz"
  },
  {
   "word": "unless",
@@ -87,7 +95,8 @@
   "tip": "反向条件：除了这个情况，其他都不成立",
   "example": "I won't go unless you come with me.",
   "example_zh": "除非你跟我一起，否则我不去。",
-  "example_kk": "aɪ wont ɡo ənˈlɛs ju kʌm wɪθ mi"
+  "example_kk": "aɪ wont ɡo ənˈlɛs ju kʌm wɪθ mi",
+  "dj": "ənˈles"
  },
  {
   "word": "assume",
@@ -97,7 +106,8 @@
   "tip": "没证据就先认定。名词 assumption",
   "example": "Don't assume it's true just because it's popular.",
   "example_zh": "别因为它流行就想当然认为它对。",
-  "example_kk": "dont əˈsum ɪts tru dʒʌst bɪˈkəz, bɪˈkɔz ɪts ˈpɑpjəlɚ"
+  "example_kk": "dont əˈsum ɪts tru dʒʌst bɪˈkəz, bɪˈkɔz ɪts ˈpɑpjəlɚ",
+  "dj": "əˈsjuːm"
  },
  {
   "word": "claim",
@@ -107,7 +117,8 @@
   "tip": "带怀疑色彩：他说了，但不一定真",
   "example": "The company claims the product is safe.",
   "example_zh": "公司声称这个产品是安全的。",
-  "example_kk": "ˈkʌmpənɪ klemz ˈprɑdʌkt ɪz sef"
+  "example_kk": "ˈkʌmpənɪ klemz ˈprɑdʌkt ɪz sef",
+  "dj": "kleɪm"
  },
  {
   "word": "evidence",
@@ -117,7 +128,8 @@
   "tip": "比 proof 弱，科研用词。不可数，不加 s",
   "example": "There's no evidence that it works.",
   "example_zh": "没有证据表明它有效。",
-  "example_kk": "ðɛrz no ˈɛvɪdəns ðæt ɪt wɝks"
+  "example_kk": "ðɛrz no ˈɛvɪdəns ðæt ɪt wɝks",
+  "dj": "ˈevɪdəns; ˈevədəns"
  },
  {
   "word": "argue",
@@ -127,7 +139,8 @@
   "tip": "不是吵架，是\"提出理由支持某观点\"",
   "example": "He argues that the system is broken.",
   "example_zh": "他主张这个系统已经坏了。",
-  "example_kk": "hi ˈɑrgjuz ðæt ˈsɪstəm ɪz ˈbrokən"
+  "example_kk": "hi ˈɑrgjuz ðæt ˈsɪstəm ɪz ˈbrokən",
+  "dj": "ˈɑːɡjuː"
  },
  {
   "word": "suggest",
@@ -137,7 +150,8 @@
   "tip": "数据/研究 suggest = 结果指向什么，不是\"建议\"",
   "example": "The results suggest a link between the two.",
   "example_zh": "结果暗示两者之间存在关联。",
-  "example_kk": "rɪˈzʌlts səˈdʒɛst lɪŋk bɪˈtwin tu"
+  "example_kk": "rɪˈzʌlts səˈdʒɛst lɪŋk bɪˈtwin tu",
+  "dj": "səˈdʒest"
  },
  {
   "word": "tend to",
@@ -147,7 +161,8 @@
   "tip": "描述统计规律，不绝对",
   "example": "People tend to overestimate their own skills.",
   "example_zh": "人往往高估自己的技能。",
-  "example_kk": "ˈpip(ə)l tɛnd tɪ ˌovɚˈɛstɪmet ðɛr on skɪlz"
+  "example_kk": "ˈpip(ə)l tɛnd tɪ ˌovɚˈɛstɪmet ðɛr on skɪlz",
+  "dj": "tend tuː; tə"
  },
  {
   "word": "point out",
@@ -157,7 +172,8 @@
   "tip": "提醒对方没注意到的事，中性不冒犯",
   "example": "She pointed out a mistake in my report.",
   "example_zh": "她指出了我报告里的一个错误。",
-  "example_kk": "ʃi ˈpɔɪntɪd aʊt mɪˈstek ɪn maɪ rɪˈpɔrt"
+  "example_kk": "ʃi ˈpɔɪntɪd aʊt mɪˈstek ɪn maɪ rɪˈpɔrt",
+  "dj": "pɔɪnt aʊt"
  },
  {
   "word": "in my view",
@@ -167,7 +183,8 @@
   "tip": "亮明立场，比 I think 更有分量",
   "example": "In my view, the risk is overstated.",
   "example_zh": "在我看来，风险被夸大了。",
-  "example_kk": "ɪn maɪ vju rɪsk ɪz ˈoʊvərˌsteɪtɪd"
+  "example_kk": "ɪn maɪ vju rɪsk ɪz ˈoʊvərˌsteɪtɪd",
+  "dj": "ɪn maɪ vjuː"
  },
  {
   "word": "make sense",
@@ -177,7 +194,8 @@
   "tip": "最高频的口语判断词，听不懂就说它",
   "example": "That doesn't make sense to me.",
   "example_zh": "这对我来说说不通。",
-  "example_kk": "ðæt ˈdʌznt mek sɛns tɪ mi"
+  "example_kk": "ðæt ˈdʌznt mek sɛns tɪ mi",
+  "dj": "meɪk sens"
  },
  {
   "word": "be worth",
@@ -187,7 +205,8 @@
   "tip": "worth + 名词/动名词，后面不加 to",
   "example": "It's worth reading twice.",
   "example_zh": "这值得读两遍。",
-  "example_kk": "ɪts wɝθ ˈridɪŋ twaɪs"
+  "example_kk": "ɪts wɝθ ˈridɪŋ twaɪs",
+  "dj": "biː; bi wɜːθ"
  },
  {
   "word": "increase",
@@ -197,7 +216,8 @@
   "tip": "名词可数：an increase of 5%（涨了5%）",
   "example": "Costs increased by 12 percent last year.",
   "example_zh": "去年成本上升了 12%。",
-  "example_kk": "kɔsts ɪnˈkrist baɪ pɚˈsɛnt læst jɪr"
+  "example_kk": "kɔsts ɪnˈkrist baɪ pɚˈsɛnt læst jɪr",
+  "dj": "ɪnˈkriːs"
  },
  {
   "word": "decline",
@@ -207,7 +227,8 @@
   "tip": "decrease 的正式版；也指\"婉拒\"",
   "example": "Sales declined for three quarters in a row.",
   "example_zh": "销售额连续三个季度下滑。",
-  "example_kk": "ˈselz dɪˈklaɪnd fər θri ˈkwɔrtɚz ɪn ro"
+  "example_kk": "ˈselz dɪˈklaɪnd fər θri ˈkwɔrtɚz ɪn ro",
+  "dj": "dɪˈklaɪn"
  },
  {
   "word": "significant",
@@ -217,7 +238,8 @@
   "tip": "统计学里 = 不是偶然；别乱表示\"很大\"",
   "example": "The difference is statistically significant.",
   "example_zh": "这个差异在统计上显著。",
-  "example_kk": "ˈdɪfrəns ɪz stəˈtɪstɪklɪ sɪɡˈnɪfɪkənt"
+  "example_kk": "ˈdɪfrəns ɪz stəˈtɪstɪklɪ sɪɡˈnɪfɪkənt",
+  "dj": "sɪɡˈnɪfɪkənt"
  },
  {
   "word": "average",
@@ -227,7 +249,8 @@
   "tip": "on average = 平均而言",
   "example": "On average, users spend 40 minutes a day.",
   "example_zh": "平均而言，用户每天花 40 分钟。",
-  "example_kk": "ɑn ˈævɚɪdʒ ˈjʊzɚ spɛnd ˈmɪnɪts de"
+  "example_kk": "ɑn ˈævɚɪdʒ ˈjʊzɚ spɛnd ˈmɪnɪts de",
+  "dj": "ˈævərɪdʒ"
  },
  {
   "word": "estimate",
@@ -237,7 +260,8 @@
   "tip": "核心词：不是精确值，是估出来",
   "example": "We estimate the project will take six months.",
   "example_zh": "我们估计这个项目要六个月。",
-  "example_kk": "wi ˈɛstəˌmeɪt ˈprɑʤɛkt wɪl tek sɪks mʌnθs"
+  "example_kk": "wi ˈɛstəˌmeɪt ˈprɑʤɛkt wɪl tek sɪks mʌnθs",
+  "dj": "ˈestɪmət; ˈestɪmeɪt"
  },
  {
   "word": "account for",
@@ -247,7 +271,8 @@
   "tip": "两个意思都会遇到，靠上下文判断",
   "example": "Labor accounts for half of the total cost.",
   "example_zh": "人工占总成本的一半。",
-  "example_kk": "ˈlebɚ əˈkaʊnts fər hæf əv ˈtot(ə)l kɔst"
+  "example_kk": "ˈlebɚ əˈkaʊnts fər hæf əv ˈtot(ə)l kɔst",
+  "dj": "əˈkaʊnt fɔː; fə"
  },
  {
   "word": "roughly",
@@ -257,7 +282,8 @@
   "tip": "口语的\"大约\"，比 approximately 轻",
   "example": "It costs roughly a thousand dollars.",
   "example_zh": "这大概要一千美元。",
-  "example_kk": "ɪt kɔsts ˈrʌflɪ ˈθaʊz(ə)nd ˈdɔlərz"
+  "example_kk": "ɪt kɔsts ˈrʌflɪ ˈθaʊz(ə)nd ˈdɔlərz",
+  "dj": "ˈrʌfli"
  },
  {
   "word": "sharp",
@@ -267,7 +293,8 @@
   "tip": "形容曲线陡：a sharp rise 不是\"尖的上升\"",
   "example": "There was a sharp drop in demand.",
   "example_zh": "需求出现了急剧下降。",
-  "example_kk": "ðɛr wɑz ʃɑrp drɑp ɪn dɪˈmænd"
+  "example_kk": "ðɛr wɑz ʃɑrp drɑp ɪn dɪˈmænd",
+  "dj": "ʃɑːp"
  },
  {
   "word": "peak",
@@ -277,7 +304,8 @@
   "tip": "曲线最高那一点；at its peak = 在顶峰",
   "example": "Traffic peaks around eight in the evening.",
   "example_zh": "流量在晚上八点左右达到峰值。",
-  "example_kk": "ˈtræfɪk piks əˈraʊnd et ɪn ˈivnɪŋ"
+  "example_kk": "ˈtræfɪk piks əˈraʊnd et ɪn ˈivnɪŋ",
+  "dj": "piːk"
  },
  {
   "word": "cause",
@@ -287,7 +315,8 @@
   "tip": "科学文章最常见因果词，比 lead to 直接",
   "example": "Smoking causes lung cancer.",
   "example_zh": "吸烟导致肺癌。",
-  "example_kk": "ˈsmokɪŋ ˈkɔzɪz lʌŋ ˈkænsɚ"
+  "example_kk": "ˈsmokɪŋ ˈkɔzɪz lʌŋ ˈkænsɚ",
+  "dj": "kɔːz"
  },
  {
   "word": "theory",
@@ -297,7 +326,8 @@
   "tip": "科学里的 theory = 经过检验的解释框架，不是瞎猜",
   "example": "Evolution is a scientific theory, not a guess.",
   "example_zh": "进化论是科学理论，不是瞎猜。",
-  "example_kk": "ˌɛvəˈluʃ(ə)n ɪz ˌsaɪənˈtɪfɪk ˈθiɚɪ nɑt ɡɛs"
+  "example_kk": "ˌɛvəˈluʃ(ə)n ɪz ˌsaɪənˈtɪfɪk ˈθiɚɪ nɑt ɡɛs",
+  "dj": "ˈθɪəri"
  },
  {
   "word": "hypothesis",
@@ -307,7 +337,8 @@
   "tip": "还没验证的猜想，可以被实验推翻",
   "example": "The experiment tested a simple hypothesis.",
   "example_zh": "这个实验检验了一个简单的假说。",
-  "example_kk": "ɪkˈspɛrɪmənt ˈtɛstɪd ˈsɪmp(ə)l haɪˈpɑθəsɪs"
+  "example_kk": "ɪkˈspɛrɪmənt ˈtɛstɪd ˈsɪmp(ə)l haɪˈpɑθəsɪs",
+  "dj": "haɪˈpɒθəsɪs"
  },
  {
   "word": "observe",
@@ -317,7 +348,8 @@
   "tip": "科研指观测；口语 = \"我注意到\"",
   "example": "Researchers observed the same pattern in mice.",
   "example_zh": "研究人员在老鼠身上观察到同样的模式。",
-  "example_kk": "ˈrisɝtʃɚz əbˈzɝvd sem ˈpætɚn ɪn maɪs"
+  "example_kk": "ˈrisɝtʃɚz əbˈzɝvd sem ˈpætɚn ɪn maɪs",
+  "dj": "əbˈzɜːv"
  },
  {
   "word": "measure",
@@ -327,7 +359,8 @@
   "tip": "measure 做名词是\"措施\"，别搞混",
   "example": "We cannot measure what we do not define.",
   "example_zh": "定义不了的东西就测量不了。",
-  "example_kk": "wi ˈkænɑt ˈmɛʒɚ wʌt wi du nɑt dɪˈfaɪn"
+  "example_kk": "wi ˈkænɑt ˈmɛʒɚ wʌt wi du nɑt dɪˈfaɪn",
+  "dj": "ˈmeʒə"
  },
  {
   "word": "relationship",
@@ -337,7 +370,8 @@
   "tip": "相关不等于因果：correlation is not causation",
   "example": "They found a relationship between sleep and memory.",
   "example_zh": "他们发现睡眠和记忆之间存在关联。",
-  "example_kk": "ðe faʊnd rɪˈleʃ(ə)nʃɪp bɪˈtwin slip ənd ˈmɛmɚɪ"
+  "example_kk": "ðe faʊnd rɪˈleʃ(ə)nʃɪp bɪˈtwin slip ənd ˈmɛmɚɪ",
+  "dj": "rɪˈleɪʃnʃɪp"
  },
  {
   "word": "reliable",
@@ -347,7 +381,8 @@
   "tip": "可重复得到同样的结果；反义 unreliable",
   "example": "This method isn't reliable enough yet.",
   "example_zh": "这个方法还不够可靠。",
-  "example_kk": "ðɪs ˈmɛθəd ˈɪz(ə)nt rɪˈlaɪəb(ə)l ɪˈnʌf jɛt"
+  "example_kk": "ðɪs ˈmɛθəd ˈɪz(ə)nt rɪˈlaɪəb(ə)l ɪˈnʌf jɛt",
+  "dj": "rɪˈlaɪəbl"
  },
  {
   "word": "factor",
@@ -357,7 +392,8 @@
   "tip": "影响结果的一个变量",
   "example": "Cost is only one factor in the decision.",
   "example_zh": "成本只是决策中的一个因素。",
-  "example_kk": "kɔst ɪz ˈonlɪ wʌn ˈfæktɚ ɪn dɪˈsɪʒ(ə)n"
+  "example_kk": "kɔst ɪz ˈonlɪ wʌn ˈfæktɚ ɪn dɪˈsɪʒ(ə)n",
+  "dj": "ˈfæktə"
  },
  {
   "word": "consequence",
@@ -367,7 +403,8 @@
   "tip": "偏负面的\"结果\"，比 result 正式",
   "example": "Few people thought about the long-term consequences.",
   "example_zh": "很少有人考虑长期后果。",
-  "example_kk": "fju ˈpip(ə)l θɔt əˈbaʊt lɔŋ tɝm ˈkɑnsɪkwɛnsɪz"
+  "example_kk": "fju ˈpip(ə)l θɔt əˈbaʊt lɔŋ tɝm ˈkɑnsɪkwɛnsɪz",
+  "dj": "ˈkɒnsɪkwəns; ˈkɒnsəkwəns"
  },
  {
   "word": "fundamental",
@@ -377,7 +414,8 @@
   "tip": "比 basic 沉，指底层原理",
   "example": "This is a fundamental misunderstanding.",
   "example_zh": "这是一个根本性的误解。",
-  "example_kk": "ðɪs ɪz ˌfʌndəˈmɛnt(ə)l ˌmɪsʌndɚˈstændɪŋ"
+  "example_kk": "ðɪs ɪz ˌfʌndəˈmɛnt(ə)l ˌmɪsʌndɚˈstændɪŋ",
+  "dj": "ˌfʌndəˈmentl"
  },
  {
   "word": "frustrated",
@@ -387,7 +425,8 @@
   "tip": "想做成但做不到的那个劲，学外语最需要这个词",
   "example": "I got frustrated and gave up.",
   "example_zh": "我一沮丧就放弃了。",
-  "example_kk": "aɪ ɡɑt ˈfrʌstretɪd ənd ɡev ʌp"
+  "example_kk": "aɪ ɡɑt ˈfrʌstretɪd ənd ɡev ʌp",
+  "dj": "frʌˈstreɪtɪd; frʌˈstreɪtəd"
  },
  {
   "word": "overwhelmed",
@@ -397,7 +436,8 @@
   "tip": "信息量或任务压过了能力",
   "example": "There's too much information. I feel overwhelmed.",
   "example_zh": "信息太多，我应付不过来。",
-  "example_kk": "ðɛrz tu mʌtʃ ˌɪnfɚˈmeʃ(ə)n aɪ fil ˌovɚˈwɛlmd"
+  "example_kk": "ðɛrz tu mʌtʃ ˌɪnfɚˈmeʃ(ə)n aɪ fil ˌovɚˈwɛlmd",
+  "dj": "ˌəʊvəˈwelmd"
  },
  {
   "word": "confident",
@@ -407,7 +447,8 @@
   "tip": "be confident about + 事；in + 人",
   "example": "I'm not confident about my pronunciation.",
   "example_zh": "我对自己的发音没信心。",
-  "example_kk": "aɪm nɑt ˈkɑnfɪdənt əˈbaʊt maɪ prəˌnʌnsɪˈeʃ(ə)n"
+  "example_kk": "aɪm nɑt ˈkɑnfɪdənt əˈbaʊt maɪ prəˌnʌnsɪˈeʃ(ə)n",
+  "dj": "ˈkɒnfɪdənt; ˈkɒnfədənt"
  },
  {
   "word": "awkward",
@@ -417,7 +458,8 @@
   "tip": "不只是\"尴尬\"，也指\"不顺手、不顺口\"",
   "example": "It felt awkward to speak in front of them.",
   "example_zh": "在他们面前讲话感觉很别扭。",
-  "example_kk": "ɪt fɛlt ˈɔkwɚd tɪ spik ɪn frʌnt əv ðɛm"
+  "example_kk": "ɪt fɛlt ˈɔkwɚd tɪ spik ɪn frʌnt əv ðɛm",
+  "dj": "ˈɔːkwəd"
  },
  {
   "word": "make progress",
@@ -427,7 +469,8 @@
   "tip": "progress 不可数，不说 a progress",
   "example": "I'm making progress, just slowly.",
   "example_zh": "我在进步，只是慢。",
-  "example_kk": "aɪm ˈmekɪŋ ˈprɑɡrɛs dʒʌst ˈslolɪ"
+  "example_kk": "aɪm ˈmekɪŋ ˈprɑɡrɛs dʒʌst ˈslolɪ",
+  "dj": "meɪk ˈprəʊɡres; prəˈɡres"
  },
  {
   "word": "get used to",
@@ -437,7 +480,8 @@
   "tip": "used to do = 过去常做；be used to doing = 习惯",
   "example": "I'm getting used to it now.",
   "example_zh": "我现在慢慢习惯了。",
-  "example_kk": "aɪm ˈɡɛtɪŋ just tɪ ɪt naʊ"
+  "example_kk": "aɪm ˈɡɛtɪŋ just tɪ ɪt naʊ",
+  "dj": "ɡet juːst tuː; tə"
  },
  {
   "word": "figure out",
@@ -447,7 +491,8 @@
   "tip": "口语第一顺位的\"搞清楚\"",
   "example": "I finally figured out how it works.",
   "example_zh": "我终于弄明白它是怎么运作的了。",
-  "example_kk": "aɪ ˈfaɪnəlɪ ˈfɪɡjɚd aʊt haʊ ɪt wɝks"
+  "example_kk": "aɪ ˈfaɪnəlɪ ˈfɪɡjɚd aʊt haʊ ɪt wɝks",
+  "dj": "ˈfɪɡə aʊt"
  },
  {
   "word": "give up",
@@ -457,7 +502,8 @@
   "tip": "give up on + 人/事 = 对…不再抱希望",
   "example": "Don't give up on it yet.",
   "example_zh": "先别放弃它。",
-  "example_kk": "dont ɡɪv ʌp ɑn ɪt jɛt"
+  "example_kk": "dont ɡɪv ʌp ɑn ɪt jɛt",
+  "dj": "ɡɪv ʌp"
  },
  {
   "word": "stick with",
@@ -467,7 +513,8 @@
   "tip": "stick with + 计划/选择，含\"继续用同一个\"",
   "example": "Stick with one method for a month.",
   "example_zh": "一个方法坚持用一个月。",
-  "example_kk": "stɪk wɪθ wʌn ˈmɛθəd fər mʌnθ"
+  "example_kk": "stɪk wɪθ wʌn ˈmɛθəd fər mʌnθ",
+  "dj": "stɪk wɪð"
  },
  {
   "word": "available",
@@ -477,7 +524,8 @@
   "tip": "问人有没有空、问东西有没有货都用它",
   "example": "Are you available tomorrow morning?",
   "example_zh": "你明天上午有空吗？",
-  "example_kk": "ər ju əˈveləb(ə)l təˈmɑro ˈmɔrnɪŋ"
+  "example_kk": "ər ju əˈveləb(ə)l təˈmɑro ˈmɔrnɪŋ",
+  "dj": "əˈveɪləbl"
  },
  {
   "word": "arrange",
@@ -487,7 +535,8 @@
   "tip": "比 plan 具体，含\"把各方协调好\"",
   "example": "Can you arrange a meeting for next week?",
   "example_zh": "你能安排下周开个会吗？",
-  "example_kk": "kən ju əˈrendʒ ˈmitɪŋ fər nɛkst wik"
+  "example_kk": "kən ju əˈrendʒ ˈmitɪŋ fər nɛkst wik",
+  "dj": "əˈreɪndʒ"
  },
  {
   "word": "confirm",
@@ -497,7 +546,8 @@
   "tip": "口头或书面核对一遍",
   "example": "Could you confirm the time by email?",
   "example_zh": "你能邮件确认一下时间吗？",
-  "example_kk": "kʊd ju kənˈfɝm taɪm baɪ ˈimel"
+  "example_kk": "kʊd ju kənˈfɝm taɪm baɪ ˈimel",
+  "dj": "kənˈfɜːm"
  },
  {
   "word": "cancel",
@@ -507,7 +557,8 @@
   "tip": "美式过去式 canceled，英式 cancelled，都看得懂",
   "example": "I had to cancel the appointment.",
   "example_zh": "我不得不取消了预约。",
-  "example_kk": "aɪ hæd tɪ ˈkæns(ə)l əˈpɔɪntmənt"
+  "example_kk": "aɪ hæd tɪ ˈkæns(ə)l əˈpɔɪntmənt",
+  "dj": "ˈkænsl"
  },
  {
   "word": "deadline",
@@ -517,7 +568,8 @@
   "tip": "miss the deadline = 误期",
   "example": "The deadline is Friday, so let's move.",
   "example_zh": "截止是周五，我们得快。",
-  "example_kk": "ˈdɛdlaɪn ɪz ˈfraɪde so lɛts muv"
+  "example_kk": "ˈdɛdlaɪn ɪz ˈfraɪde so lɛts muv",
+  "dj": "ˈdedlaɪn"
  },
  {
   "word": "remind",
@@ -527,7 +579,8 @@
   "tip": "remind sb of sth = 让某人想起某事",
   "example": "Remind me to call him later.",
   "example_zh": "提醒我晚点给他打电话。",
-  "example_kk": "rɪˈmaɪnd mi tɪ kɔl ɪm ˈletɚ"
+  "example_kk": "rɪˈmaɪnd mi tɪ kɔl ɪm ˈletɚ",
+  "dj": "rɪˈmaɪnd"
  },
  {
   "word": "mention",
@@ -537,7 +590,8 @@
   "tip": "轻描淡写地说到，不展开",
   "example": "She mentioned something about a new project.",
   "example_zh": "她提到过一个新项目的事。",
-  "example_kk": "ʃi ˈmɛnʃ(ə)nd ˈsʌmθɪŋ əˈbaʊt nu ˈprɑʤɛkt"
+  "example_kk": "ʃi ˈmɛnʃ(ə)nd ˈsʌmθɪŋ əˈbaʊt nu ˈprɑʤɛkt",
+  "dj": "ˈmenʃn"
  },
  {
   "word": "attachment",
@@ -547,7 +601,8 @@
   "tip": "邮件里那个附件的正式说法",
   "example": "I can't open the attachment you sent.",
   "example_zh": "你发的附件我打不开。",
-  "example_kk": "aɪ kænt ˈopən əˈtætʃmənt ju sɛnt"
+  "example_kk": "aɪ kænt ˈopən əˈtætʃmənt ju sɛnt",
+  "dj": "əˈtætʃmənt"
  },
  {
   "word": "follow up",
@@ -557,7 +612,8 @@
   "tip": "问进展的通用动作，商务常用",
   "example": "I'll follow up with them tomorrow.",
   "example_zh": "我明天跟他们跟进一下。",
-  "example_kk": "aɪl ˈfɑlo ʌp wɪθ ðɛm təˈmɑro"
+  "example_kk": "aɪl ˈfɑlo ʌp wɪθ ðɛm təˈmɑro",
+  "dj": "ˈfɒləʊ ʌp"
  },
  {
   "word": "in advance",
@@ -567,6 +623,3384 @@
   "tip": "预订、准备类场景必用",
   "example": "Please let me know in advance.",
   "example_zh": "请提前告诉我。",
-  "example_kk": "pliz lɛt mi no ɪn ədˈvæns"
+  "example_kk": "pliz lɛt mi no ɪn ədˈvæns",
+  "dj": "ɪn ədˈvɑːns"
+ },
+ {
+  "word": "see",
+  "cat": "音标 · i 长衣",
+  "pos": "v. 看见，看到",
+  "kk": "si",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "siː"
+ },
+ {
+  "word": "tree",
+  "cat": "音标 · i 长衣",
+  "pos": "n. 树（乔木）",
+  "kk": "tri",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "triː"
+ },
+ {
+  "word": "meet",
+  "cat": "音标 · i 长衣",
+  "pos": "v. 结识，被引见",
+  "kk": "mit",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "miːt"
+ },
+ {
+  "word": "week",
+  "cat": "音标 · i 长衣",
+  "pos": "n. 星期，周",
+  "kk": "wik",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wiːk"
+ },
+ {
+  "word": "green",
+  "cat": "音标 · i 长衣",
+  "pos": "adj. 绿色的",
+  "kk": "ɡrin",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɡriːn"
+ },
+ {
+  "word": "keep",
+  "cat": "音标 · i 长衣",
+  "pos": "v. （使）保持，（使）留在",
+  "kk": "kip",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kiːp"
+ },
+ {
+  "word": "need",
+  "cat": "音标 · i 长衣",
+  "pos": "v. 需要",
+  "kk": "nid",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "niːd"
+ },
+ {
+  "word": "sleep",
+  "cat": "音标 · i 长衣",
+  "pos": "v. 睡，睡觉",
+  "kk": "slip",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sliːp"
+ },
+ {
+  "word": "feel",
+  "cat": "音标 · i 长衣",
+  "pos": "v. 感受到，体会到",
+  "kk": "fil",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fiːl"
+ },
+ {
+  "word": "clean",
+  "cat": "音标 · i 长衣",
+  "pos": "adj. 洁净的，干净的",
+  "kk": "klin",
+  "tip": "音素 i（长衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kliːn"
+ },
+ {
+  "word": "sit",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "v. 坐下，就座",
+  "kk": "sɪt",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sɪt"
+ },
+ {
+  "word": "big",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "adj. （尺寸、数量、规模或年龄）大的",
+  "kk": "bɪɡ",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bɪɡ"
+ },
+ {
+  "word": "fish",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "n. 鱼",
+  "kk": "fɪʃ",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fɪʃ"
+ },
+ {
+  "word": "give",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "v. 给，交给",
+  "kk": "ɡɪv",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɡɪv"
+ },
+ {
+  "word": "live",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "v. 生存，活着",
+  "kk": "/lɪv/",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lɪv; laɪv"
+ },
+ {
+  "word": "think",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "v. 认为，以为",
+  "kk": "θɪŋk",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "θɪŋk"
+ },
+ {
+  "word": "win",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "v. （在战斗、比赛、游戏等中）赢，获胜",
+  "kk": "wɪn",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɪn"
+ },
+ {
+  "word": "ship",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "n. （大）船，舰",
+  "kk": "ʃɪp",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ʃɪp"
+ },
+ {
+  "word": "kick",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "v. 踢，踢腿",
+  "kk": "kɪk",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kɪk"
+ },
+ {
+  "word": "chips",
+  "cat": "音标 · ɪ 短衣",
+  "pos": "n. [食品]炸土豆条",
+  "kk": "tʃɪps",
+  "tip": "音素 ɪ（短衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tʃɪps"
+ },
+ {
+  "word": "bed",
+  "cat": "音标 · e 短哎",
+  "pos": "n. 床，床铺，床位",
+  "kk": "bɛd",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bed"
+ },
+ {
+  "word": "red",
+  "cat": "音标 · e 短哎",
+  "pos": "adj. 红的，红色的",
+  "kk": "rɛd",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "red"
+ },
+ {
+  "word": "pen",
+  "cat": "音标 · e 短哎",
+  "pos": "n. 笔，钢笔",
+  "kk": "pɛn",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pen"
+ },
+ {
+  "word": "ten",
+  "cat": "音标 · e 短哎",
+  "pos": "num. 十个，十",
+  "kk": "tɛn",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ten"
+ },
+ {
+  "word": "desk",
+  "cat": "音标 · e 短哎",
+  "pos": "n. 书桌，办公桌，写字台",
+  "kk": "dɛsk",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "desk"
+ },
+ {
+  "word": "help",
+  "cat": "音标 · e 短哎",
+  "pos": "v. 帮助，援助",
+  "kk": "hɛlp",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "help"
+ },
+ {
+  "word": "next",
+  "cat": "音标 · e 短哎",
+  "pos": "adj. 下一个的，接下来的",
+  "kk": "nɛkst",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "nekst"
+ },
+ {
+  "word": "test",
+  "cat": "音标 · e 短哎",
+  "pos": "n. （书面或口头的）测验，考试",
+  "kk": "tɛst",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "test"
+ },
+ {
+  "word": "step",
+  "cat": "音标 · e 短哎",
+  "pos": "n. 迈步，脚步",
+  "kk": "stɛp",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "step"
+ },
+ {
+  "word": "send",
+  "cat": "音标 · e 短哎",
+  "pos": "v. 邮寄，发送",
+  "kk": "sɛnd",
+  "tip": "音素 e（短哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "send"
+ },
+ {
+  "word": "get",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "v. 收到，接到",
+  "kk": "ɡɛt",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɡet"
+ },
+ {
+  "word": "set",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "v. 放，置",
+  "kk": "sɛt",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "set"
+ },
+ {
+  "word": "let",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "v. 允许，准许，同意",
+  "kk": "lɛt",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "let"
+ },
+ {
+  "word": "met",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "v. 遇见（meet 的过去式和过去分词）",
+  "kk": "mɛt",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "met"
+ },
+ {
+  "word": "said",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "adj. <法律>上述的，该……",
+  "kk": "sɛd",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sed"
+ },
+ {
+  "word": "head",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "n. 头",
+  "kk": "hɛd",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hed"
+ },
+ {
+  "word": "friend",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "n. 朋友，友人",
+  "kk": "frɛnd",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "frend"
+ },
+ {
+  "word": "bread",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "n. 面包",
+  "kk": "brɛd",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bred"
+ },
+ {
+  "word": "dead",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "adj. 死的，去世的",
+  "kk": "dɛd",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ded"
+ },
+ {
+  "word": "many",
+  "cat": "音标 · ɛ 哎口大",
+  "pos": "det. 许多",
+  "kk": "ˈmɛnɪ",
+  "tip": "音素 ɛ（哎口大）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈmeni"
+ },
+ {
+  "word": "cat",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "n. 猫，猫科动物",
+  "kk": "kæt",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kæt"
+ },
+ {
+  "word": "bat",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "n. 球棒，球拍",
+  "kk": "bæt",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bæt"
+ },
+ {
+  "word": "map",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "n. 地图",
+  "kk": "mæp",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "mæp"
+ },
+ {
+  "word": "bag",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "n. 袋，包",
+  "kk": "bæɡ",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bæɡ"
+ },
+ {
+  "word": "hand",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "n. 手",
+  "kk": "hænd",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hænd"
+ },
+ {
+  "word": "plan",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "n. （详细）规划",
+  "kk": "plæn",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "plæn"
+ },
+ {
+  "word": "last",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "adj. 最后的",
+  "kk": "læst",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lɑːst"
+ },
+ {
+  "word": "fast",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "adj. 快的，迅速的",
+  "kk": "fæst",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fɑːst"
+ },
+ {
+  "word": "class",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "n. 班级",
+  "kk": "klæs",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "klɑːs"
+ },
+ {
+  "word": "thank",
+  "cat": "音标 · æ 大嘴哎",
+  "pos": "v. 感谢，向……表示谢意",
+  "kk": "θæŋk",
+  "tip": "音素 æ（大嘴哎）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "θæŋk"
+ },
+ {
+  "word": "far",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "adv. 远，遥远地",
+  "kk": "fɑr",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fɑː"
+ },
+ {
+  "word": "car",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "n. 汽车，轿车",
+  "kk": "kɑr",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kɑː"
+ },
+ {
+  "word": "star",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "n. 星，恒星",
+  "kk": "stɑr",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "stɑː"
+ },
+ {
+  "word": "park",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "n. 公园",
+  "kk": "pɑrk",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pɑːk"
+ },
+ {
+  "word": "hard",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "adj. 硬的，坚固的",
+  "kk": "hɑrd",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hɑːd"
+ },
+ {
+  "word": "dark",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "adj. 黑暗的，昏暗的",
+  "kk": "dɑrk",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dɑːk"
+ },
+ {
+  "word": "card",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "n. 银行卡，身份证",
+  "kk": "kɑrd",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kɑːd"
+ },
+ {
+  "word": "farm",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "n. 农场，养殖场",
+  "kk": "fɑrm",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fɑːm"
+ },
+ {
+  "word": "part",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "n. 部分",
+  "kk": "pɑrt",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pɑːt"
+ },
+ {
+  "word": "start",
+  "cat": "音标 · ɑ 大嘴啊",
+  "pos": "v. 开始，着手",
+  "kk": "stɑrt",
+  "tip": "音素 ɑ（大嘴啊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "stɑːt"
+ },
+ {
+  "word": "law",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "n. 法律（体系）",
+  "kk": "lɔ",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lɔː"
+ },
+ {
+  "word": "saw",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "n. 锯",
+  "kk": "sɔ",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sɔː"
+ },
+ {
+  "word": "fall",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "v. 降落，落下",
+  "kk": "fɔl",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fɔːl"
+ },
+ {
+  "word": "call",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "v. 给……命名，称呼",
+  "kk": "kɔl",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kɔːl"
+ },
+ {
+  "word": "wall",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "n. 城墙，围墙",
+  "kk": "wɔl",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɔːl"
+ },
+ {
+  "word": "talk",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "v. 说话，交谈，谈话",
+  "kk": "tɔk",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tɔːk"
+ },
+ {
+  "word": "walk",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "v. 走，步行",
+  "kk": "wɔk",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɔːk"
+ },
+ {
+  "word": "small",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "adj. 小型的",
+  "kk": "smɔl",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "smɔːl"
+ },
+ {
+  "word": "tall",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "adj. 高的，高大的",
+  "kk": "tɔl",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tɔːl"
+ },
+ {
+  "word": "ball",
+  "cat": "音标 · ɔ 圆口奥",
+  "pos": "n. 球，球状物",
+  "kk": "bɔl",
+  "tip": "音素 ɔ（圆口奥）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bɔːl"
+ },
+ {
+  "word": "go",
+  "cat": "音标 · o 长欧",
+  "pos": "v. 去，走",
+  "kk": "ɡo",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɡəʊ"
+ },
+ {
+  "word": "so",
+  "cat": "音标 · o 长欧",
+  "pos": "adv. （表程度）如此，这么",
+  "kk": "so",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "səʊ"
+ },
+ {
+  "word": "no",
+  "cat": "音标 · o 长欧",
+  "pos": "adv. 不，完全不（也常用于比较级前，表示并不、一点也不）",
+  "kk": "no",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "nəʊ"
+ },
+ {
+  "word": "home",
+  "cat": "音标 · o 长欧",
+  "pos": "n. 家，住宅",
+  "kk": "hom",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "həʊm"
+ },
+ {
+  "word": "open",
+  "cat": "音标 · o 长欧",
+  "pos": "adj. 开放的，营业的",
+  "kk": "ˈopən",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈəʊpən"
+ },
+ {
+  "word": "most",
+  "cat": "音标 · o 长欧",
+  "pos": "det. （数量上）最多，最大（ much, a lot of, many 的最…",
+  "kk": "most",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "məʊst"
+ },
+ {
+  "word": "over",
+  "cat": "音标 · o 长欧",
+  "pos": "adv. 向下，倒下",
+  "kk": "ˈovɚ",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈəʊvə"
+ },
+ {
+  "word": "show",
+  "cat": "音标 · o 长欧",
+  "pos": "v. 显示，表明",
+  "kk": "ʃo",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ʃəʊ"
+ },
+ {
+  "word": "know",
+  "cat": "音标 · o 长欧",
+  "pos": "v. 知道",
+  "kk": "no",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "nəʊ"
+ },
+ {
+  "word": "slow",
+  "cat": "音标 · o 长欧",
+  "pos": "adj. （移动，运行）低速的，缓慢的",
+  "kk": "slo",
+  "tip": "音素 o（长欧）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sləʊ"
+ },
+ {
+  "word": "too",
+  "cat": "音标 · u 长乌",
+  "pos": "adv. 太，过于，过度",
+  "kk": "tu",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tuː"
+ },
+ {
+  "word": "two",
+  "cat": "音标 · u 长乌",
+  "pos": "num. 二",
+  "kk": "tu",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tuː"
+ },
+ {
+  "word": "food",
+  "cat": "音标 · u 长乌",
+  "pos": "n. （植物生长的）养料",
+  "kk": "fud",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fuːd"
+ },
+ {
+  "word": "moon",
+  "cat": "音标 · u 长乌",
+  "pos": "n. 月亮，月球",
+  "kk": "mun",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "muːn"
+ },
+ {
+  "word": "soon",
+  "cat": "音标 · u 长乌",
+  "pos": "adv. 很快，马上，不久",
+  "kk": "sun",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "suːn"
+ },
+ {
+  "word": "room",
+  "cat": "音标 · u 长乌",
+  "pos": "n. 房间，室",
+  "kk": "rum",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ruːm"
+ },
+ {
+  "word": "school",
+  "cat": "音标 · u 长乌",
+  "pos": "n. （中、小）学校",
+  "kk": "skul",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "skuːl"
+ },
+ {
+  "word": "cool",
+  "cat": "音标 · u 长乌",
+  "pos": "adj. 凉的，凉爽的",
+  "kk": "kul",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kuːl"
+ },
+ {
+  "word": "pool",
+  "cat": "音标 · u 长乌",
+  "pos": "n. 游泳池",
+  "kk": "pul",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "puːl"
+ },
+ {
+  "word": "true",
+  "cat": "音标 · u 长乌",
+  "pos": "adj. 真实的",
+  "kk": "tru",
+  "tip": "音素 u（长乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "truː"
+ },
+ {
+  "word": "book",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "n. 书，书籍",
+  "kk": "bʊk",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bʊk"
+ },
+ {
+  "word": "look",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "v. 看",
+  "kk": "lʊk",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lʊk"
+ },
+ {
+  "word": "good",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "adj. 优良的",
+  "kk": "ɡʊd",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɡʊd"
+ },
+ {
+  "word": "put",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "v. 放，放置",
+  "kk": "pʊt",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pʊt"
+ },
+ {
+  "word": "full",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "adj. 满的，满是……的",
+  "kk": "fʊl",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fʊl"
+ },
+ {
+  "word": "pull",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "v. 拉，拽",
+  "kk": "pʊl",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pʊl"
+ },
+ {
+  "word": "push",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "v. 推，移动",
+  "kk": "pʊʃ",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pʊʃ"
+ },
+ {
+  "word": "cook",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "n. 厨师，炊事员",
+  "kk": "kʊk",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kʊk"
+ },
+ {
+  "word": "foot",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "n. 脚，足",
+  "kk": "fʊt",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fʊt"
+ },
+ {
+  "word": "stood",
+  "cat": "音标 · ʊ 短乌",
+  "pos": "v. 站立（stand 的过去式和过去分词）",
+  "kk": "stʊd",
+  "tip": "音素 ʊ（短乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "stʊd"
+ },
+ {
+  "word": "cup",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "n. 杯子",
+  "kk": "kʌp",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kʌp"
+ },
+ {
+  "word": "but",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "conj. 而，相反",
+  "kk": "/bət/",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bʌt; bət"
+ },
+ {
+  "word": "cut",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "v. 切，割，剪",
+  "kk": "kʌt",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kʌt"
+ },
+ {
+  "word": "run",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "v. 跑，奔跑",
+  "kk": "rʌn",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "rʌn"
+ },
+ {
+  "word": "sun",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "n. 太阳（the sun）",
+  "kk": "sʌn",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sʌn"
+ },
+ {
+  "word": "up",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "adv. 向上，由低向高",
+  "kk": "ʌp",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ʌp"
+ },
+ {
+  "word": "one",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "num. 一",
+  "kk": "wʌn",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wʌn"
+ },
+ {
+  "word": "come",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "v. 来",
+  "kk": "kʌm",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kʌm"
+ },
+ {
+  "word": "love",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "n. （对家庭成员或挚友的）喜爱，关爱",
+  "kk": "lʌv",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lʌv"
+ },
+ {
+  "word": "some",
+  "cat": "音标 · ʌ 短阿",
+  "pos": "det. 若干，一些",
+  "kk": "/səm/",
+  "tip": "音素 ʌ（短阿）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sʌm; səm"
+ },
+ {
+  "word": "about",
+  "cat": "音标 · ə 弱读额",
+  "pos": "adv. 大约",
+  "kk": "əˈbaʊt",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "əˈbaʊt"
+ },
+ {
+  "word": "above",
+  "cat": "音标 · ə 弱读额",
+  "pos": "prep. （数量或度量）在……以上，超过",
+  "kk": "əˈbʌv",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "əˈbʌv"
+ },
+ {
+  "word": "away",
+  "cat": "音标 · ə 弱读额",
+  "pos": "adv. 距离……有多远，距离……有多久",
+  "kk": "əˈwe",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "əˈweɪ"
+ },
+ {
+  "word": "again",
+  "cat": "音标 · ə 弱读额",
+  "pos": "adv. 再一次",
+  "kk": "əˈɡɛn",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "əˈɡen"
+ },
+ {
+  "word": "around",
+  "cat": "音标 · ə 弱读额",
+  "pos": "adv. 围绕，环绕",
+  "kk": "əˈraʊnd",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "əˈraʊnd"
+ },
+ {
+  "word": "idea",
+  "cat": "音标 · ə 弱读额",
+  "pos": "n. 想法，主意",
+  "kk": "aɪˈdiə",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "aɪˈdɪə"
+ },
+ {
+  "word": "sofa",
+  "cat": "音标 · ə 弱读额",
+  "pos": "n. 沙发",
+  "kk": "ˈsofə",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈsəʊfə"
+ },
+ {
+  "word": "panda",
+  "cat": "音标 · ə 弱读额",
+  "pos": "n. 熊猫，大熊猫，猫熊",
+  "kk": "ˈpændə",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈpændə"
+ },
+ {
+  "word": "zebra",
+  "cat": "音标 · ə 弱读额",
+  "pos": "n. 斑马",
+  "kk": "ˈzibrə",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈzebrə; ˈziːbrə"
+ },
+ {
+  "word": "banana",
+  "cat": "音标 · ə 弱读额",
+  "pos": "n. 香蕉",
+  "kk": "bəˈnænə",
+  "tip": "音素 ə（弱读额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bəˈnɑːnə"
+ },
+ {
+  "word": "teacher",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 教师，老师，教员",
+  "kk": "ˈtitʃɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈtiːtʃə"
+ },
+ {
+  "word": "water",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 水，雨水",
+  "kk": "ˈwɔtɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈwɔːtə"
+ },
+ {
+  "word": "father",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 父亲，爸爸",
+  "kk": "ˈfɑðɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈfɑːðə"
+ },
+ {
+  "word": "mother",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 母亲",
+  "kk": "ˈmʌðɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈmʌðə"
+ },
+ {
+  "word": "dinner",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 正餐，晚餐",
+  "kk": "ˈdɪnɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈdɪnə"
+ },
+ {
+  "word": "summer",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 夏天，夏季",
+  "kk": "ˈsʌmɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈsʌmə"
+ },
+ {
+  "word": "winter",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 冬季，（天文）从冬至点到春分点的期间",
+  "kk": "ˈwɪntɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈwɪntə"
+ },
+ {
+  "word": "letter",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 信，信函",
+  "kk": "ˈlɛtɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈletə"
+ },
+ {
+  "word": "computer",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 计算机，电脑，电子计算机",
+  "kk": "kəmˈpjutɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kəmˈpjuːtə"
+ },
+ {
+  "word": "number",
+  "cat": "音标 · ɚ 卷舌额",
+  "pos": "n. 数字",
+  "kk": "ˈnʌmbɚ",
+  "tip": "音素 ɚ（卷舌额）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈnʌmbə"
+ },
+ {
+  "word": "her",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "pron. 她（she的宾格）",
+  "kk": "/hər/",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hɜː; hə"
+ },
+ {
+  "word": "bird",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "n. 鸟",
+  "kk": "bɝd",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bɜːd"
+ },
+ {
+  "word": "work",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "n. 工作，职业",
+  "kk": "wɝk",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɜːk"
+ },
+ {
+  "word": "word",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "n. 字，词，单词",
+  "kk": "wɝd",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɜːd"
+ },
+ {
+  "word": "girl",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "n. 女孩",
+  "kk": "ɡɝl",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɡɜːl"
+ },
+ {
+  "word": "first",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "det. 第一位的，最先的",
+  "kk": "fɝst",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fɜːst"
+ },
+ {
+  "word": "third",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "num. 第三",
+  "kk": "θɝd",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "θɜːd"
+ },
+ {
+  "word": "turn",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "v. 旋转，转动",
+  "kk": "tɝn",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tɜːn"
+ },
+ {
+  "word": "learn",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "v. 学习，学会",
+  "kk": "lɝn",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lɜːn"
+ },
+ {
+  "word": "earth",
+  "cat": "音标 · ɝ 卷舌耳",
+  "pos": "n. 地球，世界",
+  "kk": "ɝθ",
+  "tip": "音素 ɝ（卷舌耳）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɜːθ"
+ },
+ {
+  "word": "day",
+  "cat": "音标 · eɪ A→I",
+  "pos": "n. 一天",
+  "kk": "de",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "deɪ"
+ },
+ {
+  "word": "say",
+  "cat": "音标 · eɪ A→I",
+  "pos": "vt. 说，讲",
+  "kk": "se",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "seɪ"
+ },
+ {
+  "word": "way",
+  "cat": "音标 · eɪ A→I",
+  "pos": "n. 方法，手段",
+  "kk": "we",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "weɪ"
+ },
+ {
+  "word": "play",
+  "cat": "音标 · eɪ A→I",
+  "pos": "v. 玩，玩耍",
+  "kk": "ple",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pleɪ"
+ },
+ {
+  "word": "make",
+  "cat": "音标 · eɪ A→I",
+  "pos": "v. 制造",
+  "kk": "mek",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "meɪk"
+ },
+ {
+  "word": "take",
+  "cat": "音标 · eɪ A→I",
+  "pos": "v. 携带，拿走",
+  "kk": "tek",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "teɪk"
+ },
+ {
+  "word": "name",
+  "cat": "音标 · eɪ A→I",
+  "pos": "n. 名字，名称",
+  "kk": "nem",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "neɪm"
+ },
+ {
+  "word": "late",
+  "cat": "音标 · eɪ A→I",
+  "pos": "adj. 晚期的，末期的",
+  "kk": "let",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "leɪt"
+ },
+ {
+  "word": "wait",
+  "cat": "音标 · eɪ A→I",
+  "pos": "v. 等候",
+  "kk": "wet",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "weɪt"
+ },
+ {
+  "word": "rain",
+  "cat": "音标 · eɪ A→I",
+  "pos": "n. 雨，雨水",
+  "kk": "ren",
+  "tip": "音素 eɪ（A→I）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "reɪn"
+ },
+ {
+  "word": "time",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "n. （以分钟、小时、天等计量的）时间",
+  "kk": "taɪm",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "taɪm"
+ },
+ {
+  "word": "like",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "prep. 像，如同",
+  "kk": "laɪk",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "laɪk"
+ },
+ {
+  "word": "line",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "n. 线，线条",
+  "kk": "laɪn",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "laɪn"
+ },
+ {
+  "word": "fine",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "adj. 令人满意的，可以接受的",
+  "kk": "faɪn",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "faɪn"
+ },
+ {
+  "word": "high",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "adj. 高的",
+  "kk": "haɪ",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "haɪ"
+ },
+ {
+  "word": "night",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "n. 夜间，夜晚",
+  "kk": "naɪt",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "naɪt"
+ },
+ {
+  "word": "light",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "n. 光，光线",
+  "kk": "laɪt",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "laɪt"
+ },
+ {
+  "word": "right",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "adj. 符合道德的，正当的",
+  "kk": "raɪt",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "raɪt"
+ },
+ {
+  "word": "my",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "pron. 我的",
+  "kk": "maɪ",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "maɪ"
+ },
+ {
+  "word": "why",
+  "cat": "音标 · aɪ 啊→衣",
+  "pos": "adv. （用于问句）为什么，为何",
+  "kk": "waɪ",
+  "tip": "音素 aɪ（啊→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "waɪ"
+ },
+ {
+  "word": "boy",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 男孩",
+  "kk": "bɔɪ",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bɔɪ"
+ },
+ {
+  "word": "toy",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 玩具",
+  "kk": "tɔɪ",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tɔɪ"
+ },
+ {
+  "word": "joy",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 欢欣，高兴",
+  "kk": "dʒɔɪ",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dʒɔɪ"
+ },
+ {
+  "word": "oil",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 燃油，润滑油",
+  "kk": "ɔɪl",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɔɪl"
+ },
+ {
+  "word": "coin",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 硬币，金属货币",
+  "kk": "kɔɪn",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kɔɪn"
+ },
+ {
+  "word": "voice",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 嗓音，说话声，歌唱声",
+  "kk": "vɔɪs",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "vɔɪs"
+ },
+ {
+  "word": "point",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 观点，论点",
+  "kk": "pɔɪnt",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "pɔɪnt"
+ },
+ {
+  "word": "noise",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 噪音，嘈杂声",
+  "kk": "nɔɪz",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "nɔɪz"
+ },
+ {
+  "word": "choice",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "n. 选择，抉择",
+  "kk": "tʃɔɪs",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tʃɔɪs"
+ },
+ {
+  "word": "join",
+  "cat": "音标 · ɔɪ 奥→衣",
+  "pos": "v. 成为……的一员，参加",
+  "kk": "dʒɔɪn",
+  "tip": "音素 ɔɪ（奥→衣）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dʒɔɪn"
+ },
+ {
+  "word": "now",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "adv. 现在，此刻",
+  "kk": "naʊ",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "naʊ"
+ },
+ {
+  "word": "how",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "adv. 怎样，如何",
+  "kk": "haʊ",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "haʊ"
+ },
+ {
+  "word": "out",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "adv. 出现",
+  "kk": "aʊt",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "aʊt"
+ },
+ {
+  "word": "house",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "n. 房子，住宅",
+  "kk": "/haʊs/",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "haʊs; haʊz"
+ },
+ {
+  "word": "down",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "adv. 朝下，向下",
+  "kk": "daʊn",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "daʊn"
+ },
+ {
+  "word": "found",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "v. 创办，成立",
+  "kk": "faʊnd",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "faʊnd"
+ },
+ {
+  "word": "round",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "adj. 圆形的，球形的",
+  "kk": "raʊnd",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "raʊnd"
+ },
+ {
+  "word": "sound",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "n. 声音，声响",
+  "kk": "saʊnd",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "saʊnd"
+ },
+ {
+  "word": "cloud",
+  "cat": "音标 · aʊ 啊→乌",
+  "pos": "n. 云，云朵",
+  "kk": "klaʊd",
+  "tip": "音素 aʊ（啊→乌）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "klaʊd"
+ },
+ {
+  "word": "pie",
+  "cat": "音标 · p 清p",
+  "pos": "n. 馅饼，果馅饼",
+  "kk": "paɪ",
+  "tip": "音素 p（清p）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "paɪ"
+ },
+ {
+  "word": "cap",
+  "cat": "音标 · p 清p",
+  "pos": "n. 帽子",
+  "kk": "kæp",
+  "tip": "音素 p（清p）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kæp"
+ },
+ {
+  "word": "happy",
+  "cat": "音标 · p 清p",
+  "pos": "adj. 快乐的",
+  "kk": "ˈhæpɪ",
+  "tip": "音素 p（清p）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈhæpi"
+ },
+ {
+  "word": "apple",
+  "cat": "音标 · p 清p",
+  "pos": "n. 苹果",
+  "kk": "ˈæp(ə)l",
+  "tip": "音素 p（清p）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈæp(ə)l"
+ },
+ {
+  "word": "paper",
+  "cat": "音标 · p 清p",
+  "pos": "n. 纸",
+  "kk": "ˈpepɚ",
+  "tip": "音素 p（清p）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈpeɪpə"
+ },
+ {
+  "word": "stop",
+  "cat": "音标 · p 清p",
+  "pos": "v. （使）停止，结束",
+  "kk": "stɑp",
+  "tip": "音素 p（清p）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "stɒp"
+ },
+ {
+  "word": "shop",
+  "cat": "音标 · p 清p",
+  "pos": "n. 商店，店铺",
+  "kk": "ʃɑp",
+  "tip": "音素 p（清p）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ʃɒp"
+ },
+ {
+  "word": "job",
+  "cat": "音标 · b 浊b",
+  "pos": "n. 工作，职业",
+  "kk": "dʒɑb",
+  "tip": "音素 b（浊b）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dʒɒb"
+ },
+ {
+  "word": "club",
+  "cat": "音标 · b 浊b",
+  "pos": "n. 俱乐部，社团",
+  "kk": "klʌb",
+  "tip": "音素 b（浊b）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "klʌb"
+ },
+ {
+  "word": "baby",
+  "cat": "音标 · b 浊b",
+  "pos": "n. 婴儿，婴孩",
+  "kk": "ˈbebɪ",
+  "tip": "音素 b（浊b）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈbeɪbi"
+ },
+ {
+  "word": "table",
+  "cat": "音标 · b 浊b",
+  "pos": "n. 桌子，台子",
+  "kk": "ˈtebl",
+  "tip": "音素 b（浊b）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈteɪb(ə)l"
+ },
+ {
+  "word": "top",
+  "cat": "音标 · t 清t",
+  "pos": "n. 顶部，顶端，上端",
+  "kk": "tɑp",
+  "tip": "音素 t（清t）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tɒp"
+ },
+ {
+  "word": "little",
+  "cat": "音标 · t 清t",
+  "pos": "adj. 小的，比较小的",
+  "kk": "ˈlɪtl",
+  "tip": "音素 t（清t）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈlɪtl"
+ },
+ {
+  "word": "city",
+  "cat": "音标 · t 清t",
+  "pos": "n. 城市，都市",
+  "kk": "ˈsɪtɪ",
+  "tip": "音素 t（清t）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈsɪti"
+ },
+ {
+  "word": "dog",
+  "cat": "音标 · d 浊d",
+  "pos": "n. 狗，犬",
+  "kk": "dɔɡ",
+  "tip": "音素 d（浊d）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dɒɡ"
+ },
+ {
+  "word": "door",
+  "cat": "音标 · d 浊d",
+  "pos": "n.  门",
+  "kk": "dɔr",
+  "tip": "音素 d（浊d）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dɔː"
+ },
+ {
+  "word": "read",
+  "cat": "音标 · d 浊d",
+  "pos": "v. 阅读，读懂",
+  "kk": "/rɛd/",
+  "tip": "音素 d（浊d）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "riːd; red"
+ },
+ {
+  "word": "ladder",
+  "cat": "音标 · d 浊d",
+  "pos": "n. 梯子",
+  "kk": "ˈlædɚ",
+  "tip": "音素 d（浊d）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈlædə"
+ },
+ {
+  "word": "key",
+  "cat": "音标 · k 清k",
+  "pos": "n. 钥匙",
+  "kk": "ki",
+  "tip": "音素 k（清k）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kiː"
+ },
+ {
+  "word": "milk",
+  "cat": "音标 · k 清k",
+  "pos": "n. （牛或羊等的）奶",
+  "kk": "mɪlk",
+  "tip": "音素 k（清k）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "mɪlk"
+ },
+ {
+  "word": "back",
+  "cat": "音标 · k 清k",
+  "pos": "n. 后面，后部",
+  "kk": "bæk",
+  "tip": "音素 k（清k）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bæk"
+ },
+ {
+  "word": "quick",
+  "cat": "音标 · k 清k",
+  "pos": "adj. 迅速的，快的",
+  "kk": "kwɪk",
+  "tip": "音素 k（清k）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kwɪk"
+ },
+ {
+  "word": "game",
+  "cat": "音标 · g 浊g",
+  "pos": "n. 游戏，比赛",
+  "kk": "ɡem",
+  "tip": "音素 g（浊g）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɡeɪm"
+ },
+ {
+  "word": "fan",
+  "cat": "音标 · f 清f",
+  "pos": "n. 风扇，扇子",
+  "kk": "fæn",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fæn"
+ },
+ {
+  "word": "four",
+  "cat": "音标 · f 清f",
+  "pos": "num. 四，四个",
+  "kk": "fɔr",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "fɔː"
+ },
+ {
+  "word": "life",
+  "cat": "音标 · f 清f",
+  "pos": "n. 生命",
+  "kk": "laɪf",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "laɪf"
+ },
+ {
+  "word": "leaf",
+  "cat": "音标 · f 清f",
+  "pos": "n. 叶，叶子",
+  "kk": "lif",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "liːf"
+ },
+ {
+  "word": "coffee",
+  "cat": "音标 · f 清f",
+  "pos": "n. 咖啡（饮品）",
+  "kk": "ˈkɔfɪ",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈkɒfi"
+ },
+ {
+  "word": "office",
+  "cat": "音标 · f 清f",
+  "pos": "n. 办公室",
+  "kk": "ˈɑfɪs",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈɒfɪs"
+ },
+ {
+  "word": "half",
+  "cat": "音标 · f 清f",
+  "pos": "n. 一半，二分之一",
+  "kk": "hæf",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hɑːf"
+ },
+ {
+  "word": "laugh",
+  "cat": "音标 · f 清f",
+  "pos": "v. 笑，发笑",
+  "kk": "læf",
+  "tip": "音素 f（清f）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lɑːf"
+ },
+ {
+  "word": "van",
+  "cat": "音标 · v 浊v",
+  "pos": "n. （厢式）小型货车",
+  "kk": "væn",
+  "tip": "音素 v（浊v）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "væn"
+ },
+ {
+  "word": "very",
+  "cat": "音标 · v 浊v",
+  "pos": "adv. （用于强调形容词或副词）很，非常",
+  "kk": "ˈvɛrɪ",
+  "tip": "音素 v（浊v）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈveri"
+ },
+ {
+  "word": "five",
+  "cat": "音标 · v 浊v",
+  "pos": "num. 五，五个",
+  "kk": "faɪv",
+  "tip": "音素 v（浊v）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "faɪv"
+ },
+ {
+  "word": "have",
+  "cat": "音标 · v 浊v",
+  "pos": "v. 拥有",
+  "kk": "/hæv/",
+  "tip": "音素 v（浊v）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hæv; həv"
+ },
+ {
+  "word": "seven",
+  "cat": "音标 · v 浊v",
+  "pos": "num. 七，七个",
+  "kk": "ˈsɛv(ə)n",
+  "tip": "音素 v（浊v）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈsev(ə)n"
+ },
+ {
+  "word": "three",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "num. 三（基数词）",
+  "kk": "θri",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "θriː"
+ },
+ {
+  "word": "thing",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "n. 东西，物",
+  "kk": "θɪŋ",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "θɪŋ"
+ },
+ {
+  "word": "month",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "n. 月，月份",
+  "kk": "mʌnθ",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "mʌnθ"
+ },
+ {
+  "word": "math",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "n. <美>数学（等于 mathematics）",
+  "kk": "mæθ",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "mæθ"
+ },
+ {
+  "word": "mouth",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "n. 嘴，口腔",
+  "kk": "/maʊθ/",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "maʊθ; maʊð"
+ },
+ {
+  "word": "bath",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "n. 浴缸，浴盆",
+  "kk": "bæθ",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bɑːθ"
+ },
+ {
+  "word": "both",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "det. 双方，两者",
+  "kk": "boθ",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bəʊθ"
+ },
+ {
+  "word": "health",
+  "cat": "音标 · θ 咬舌清",
+  "pos": "n. 身体状况",
+  "kk": "hɛlθ",
+  "tip": "音素 θ（咬舌清）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "helθ"
+ },
+ {
+  "word": "this",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "pron. 这，这个",
+  "kk": "ðɪs",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ðɪs"
+ },
+ {
+  "word": "that",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "det. 那，那个",
+  "kk": "ðæt",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ðæt"
+ },
+ {
+  "word": "they",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "pron. 第三人称复数主格代词：他们（男性或男女混合群体），她们（全女性群体）…",
+  "kk": "ðe",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ðeɪ"
+ },
+ {
+  "word": "them",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "pron. 他们，她们，它们",
+  "kk": "/ðɛm/",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ðem; ðəm"
+ },
+ {
+  "word": "then",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "adv. （指过去）当时，（指将来）到那时",
+  "kk": "ðɛn",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ðen"
+ },
+ {
+  "word": "there",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "adv. 在那里",
+  "kk": "ðɛr",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ðeə; ðə"
+ },
+ {
+  "word": "other",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "adj. （表示与已知的人或事物不同）别的，另外的",
+  "kk": "ˈʌðɚ",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈʌðə"
+ },
+ {
+  "word": "weather",
+  "cat": "音标 · ð 咬舌浊",
+  "pos": "n. 天气，气象",
+  "kk": "ˈwɛðɚ",
+  "tip": "音素 ð（咬舌浊）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈweðə"
+ },
+ {
+  "word": "sea",
+  "cat": "音标 · s 清s",
+  "pos": "n. 海洋",
+  "kk": "si",
+  "tip": "音素 s（清s）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "siː"
+ },
+ {
+  "word": "nice",
+  "cat": "音标 · s 清s",
+  "pos": "adj. 美好的，令人愉快的",
+  "kk": "naɪs",
+  "tip": "音素 s（清s）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "naɪs"
+ },
+ {
+  "word": "bus",
+  "cat": "音标 · s 清s",
+  "pos": "n. 公共汽车",
+  "kk": "bʌs",
+  "tip": "音素 s（清s）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bʌs"
+ },
+ {
+  "word": "zoo",
+  "cat": "音标 · z 浊z",
+  "pos": "n. 动物园",
+  "kk": "zu",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "zuː"
+ },
+ {
+  "word": "zero",
+  "cat": "音标 · z 浊z",
+  "pos": "num. 零",
+  "kk": "ˈzɪro",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈzɪərəʊ"
+ },
+ {
+  "word": "his",
+  "cat": "音标 · z 浊z",
+  "pos": "det. 他的，它的（指雄性动物）",
+  "kk": "/hɪz/",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hɪz; ɪz"
+ },
+ {
+  "word": "is",
+  "cat": "音标 · z 浊z",
+  "pos": "v. 是（be 的第三人称单数）",
+  "kk": "ɪz",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ɪz"
+ },
+ {
+  "word": "easy",
+  "cat": "音标 · z 浊z",
+  "pos": "adj. 容易的，不费力的",
+  "kk": "ˈizɪ",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈiːzi"
+ },
+ {
+  "word": "busy",
+  "cat": "音标 · z 浊z",
+  "pos": "adj. 繁忙的，忙碌的",
+  "kk": "ˈbɪzɪ",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈbɪzi"
+ },
+ {
+  "word": "music",
+  "cat": "音标 · z 浊z",
+  "pos": "n. 音乐，乐曲",
+  "kk": "ˈmjuzɪk",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈmjuːzɪk"
+ },
+ {
+  "word": "these",
+  "cat": "音标 · z 浊z",
+  "pos": "det. 这些（this 的复数）",
+  "kk": "ðiz",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ðiːz"
+ },
+ {
+  "word": "nose",
+  "cat": "音标 · z 浊z",
+  "pos": "n. 鼻子",
+  "kk": "noz",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "nəʊz"
+ },
+ {
+  "word": "rose",
+  "cat": "音标 · z 浊z",
+  "pos": "n. 玫瑰，蔷薇",
+  "kk": "roz",
+  "tip": "音素 z（浊z）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "rəʊz"
+ },
+ {
+  "word": "she",
+  "cat": "音标 · ʃ sh",
+  "pos": "pron. 她（主格，指女性或女孩",
+  "kk": "/ʃi/",
+  "tip": "音素 ʃ（sh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ʃiː; ʃi"
+ },
+ {
+  "word": "sure",
+  "cat": "音标 · ʃ sh",
+  "pos": "adj. 确信的，有把握的",
+  "kk": "ʃʊr",
+  "tip": "音素 ʃ（sh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ʃʊə; ʃɔː"
+ },
+ {
+  "word": "short",
+  "cat": "音标 · ʃ sh",
+  "pos": "adj. 短暂的，短期的",
+  "kk": "ʃɔrt",
+  "tip": "音素 ʃ（sh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ʃɔːt"
+ },
+ {
+  "word": "wash",
+  "cat": "音标 · ʃ sh",
+  "pos": "v. 清洗，洗涤",
+  "kk": "wɑʃ",
+  "tip": "音素 ʃ（sh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɒʃ"
+ },
+ {
+  "word": "wish",
+  "cat": "音标 · ʃ sh",
+  "pos": "v. 希望（做某事），想要（某事发生）",
+  "kk": "wɪʃ",
+  "tip": "音素 ʃ（sh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɪʃ"
+ },
+ {
+  "word": "fresh",
+  "cat": "音标 · ʃ sh",
+  "pos": "adj. 新鲜的",
+  "kk": "frɛʃ",
+  "tip": "音素 ʃ（sh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "freʃ"
+ },
+ {
+  "word": "usual",
+  "cat": "音标 · ʒ zh",
+  "pos": "adj. 通常的，惯常的",
+  "kk": "/ˈjuʒəwəl/",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈjuːʒuəl; ˈjuːʒəl"
+ },
+ {
+  "word": "pleasure",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 快乐，满足，欣慰",
+  "kk": "ˈplɛʒɚ",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈpleʒə"
+ },
+ {
+  "word": "vision",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 幻想，想象",
+  "kk": "ˈvɪʒn",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈvɪʒn"
+ },
+ {
+  "word": "television",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 电视（电视广播系统）",
+  "kk": "ˈtɛlɪvɪʒn",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈtelɪvɪʒn"
+ },
+ {
+  "word": "garage",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 车库",
+  "kk": "/gərɑʒ/",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈɡærɑːʒ; ˈɡærɑːdʒ; ˈɡærɪdʒ"
+ },
+ {
+  "word": "genre",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 体裁，类型",
+  "kk": "ˈʒɑnrə",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈʒɒnrə"
+ },
+ {
+  "word": "massage",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 按摩，推拿",
+  "kk": "məˈsɑʒ",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈmæsɑːʒ"
+ },
+ {
+  "word": "mirage",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 海市蜃楼，蜃景",
+  "kk": "məˈrɑʒ",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈmɪrɑːʒ"
+ },
+ {
+  "word": "beige",
+  "cat": "音标 · ʒ zh",
+  "pos": "n. 米色，淡棕色",
+  "kk": "beʒ",
+  "tip": "音素 ʒ（zh）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "beɪʒ"
+ },
+ {
+  "word": "he",
+  "cat": "音标 · h h",
+  "pos": "pron. 他",
+  "kk": "/hi/",
+  "tip": "音素 h（h）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hiː; hi"
+ },
+ {
+  "word": "hat",
+  "cat": "音标 · h h",
+  "pos": "n. （常指带檐的）帽子",
+  "kk": "hæt",
+  "tip": "音素 h（h）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hæt"
+ },
+ {
+  "word": "hot",
+  "cat": "音标 · h h",
+  "pos": "adj. 热的，高温的",
+  "kk": "hɑt",
+  "tip": "音素 h（h）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "hɒt"
+ },
+ {
+  "word": "hope",
+  "cat": "音标 · h h",
+  "pos": "v. 希望",
+  "kk": "hop",
+  "tip": "音素 h（h）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "həʊp"
+ },
+ {
+  "word": "behind",
+  "cat": "音标 · h h",
+  "pos": "prep. 在（或向）……的后面",
+  "kk": "bɪˈhaɪnd",
+  "tip": "音素 h（h）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bɪˈhaɪnd"
+ },
+ {
+  "word": "chair",
+  "cat": "音标 · ʧ ch",
+  "pos": "n. 椅子",
+  "kk": "tʃɛr",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tʃeə"
+ },
+ {
+  "word": "cheap",
+  "cat": "音标 · ʧ ch",
+  "pos": "adj. 便宜的，廉价的",
+  "kk": "tʃip",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tʃiːp"
+ },
+ {
+  "word": "child",
+  "cat": "音标 · ʧ ch",
+  "pos": "n. 儿童，小孩",
+  "kk": "tʃaɪld",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tʃaɪld"
+ },
+ {
+  "word": "teach",
+  "cat": "音标 · ʧ ch",
+  "pos": "v. 教授，讲授",
+  "kk": "titʃ",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tiːtʃ"
+ },
+ {
+  "word": "watch",
+  "cat": "音标 · ʧ ch",
+  "pos": "v. 看，注视",
+  "kk": "wɑtʃ",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɒtʃ"
+ },
+ {
+  "word": "much",
+  "cat": "音标 · ʧ ch",
+  "pos": "det. 许多",
+  "kk": "mʌtʃ",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "mʌtʃ"
+ },
+ {
+  "word": "lunch",
+  "cat": "音标 · ʧ ch",
+  "pos": "n. 午餐，午饭",
+  "kk": "lʌntʃ",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lʌntʃ"
+ },
+ {
+  "word": "catch",
+  "cat": "音标 · ʧ ch",
+  "pos": "v. 接住",
+  "kk": "/kæʧ/",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kætʃ"
+ },
+ {
+  "word": "which",
+  "cat": "音标 · ʧ ch",
+  "pos": "pron. 哪一个，哪一些",
+  "kk": "wɪtʃ",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɪtʃ"
+ },
+ {
+  "word": "picture",
+  "cat": "音标 · ʧ ch",
+  "pos": "n. 图片，绘画",
+  "kk": "ˈpɪktʃɚ",
+  "tip": "音素 ʧ（ch）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈpɪktʃə"
+ },
+ {
+  "word": "jump",
+  "cat": "音标 · ʤ j",
+  "pos": "v. 跳，跃",
+  "kk": "dʒʌmp",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dʒʌmp"
+ },
+ {
+  "word": "just",
+  "cat": "音标 · ʤ j",
+  "pos": "adv. 正好，恰好",
+  "kk": "dʒʌst",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "dʒʌst"
+ },
+ {
+  "word": "age",
+  "cat": "音标 · ʤ j",
+  "pos": "n. 年龄，年纪",
+  "kk": "edʒ",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "eɪdʒ"
+ },
+ {
+  "word": "page",
+  "cat": "音标 · ʤ j",
+  "pos": "n. （书、报纸、文件等的）页，面",
+  "kk": "pedʒ",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "peɪdʒ"
+ },
+ {
+  "word": "large",
+  "cat": "音标 · ʤ j",
+  "pos": "adj. （尺寸、范围、容量）大的",
+  "kk": "lɑrdʒ",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lɑːdʒ"
+ },
+ {
+  "word": "bridge",
+  "cat": "音标 · ʤ j",
+  "pos": "n. 桥",
+  "kk": "brɪdʒ",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "brɪdʒ"
+ },
+ {
+  "word": "change",
+  "cat": "音标 · ʤ j",
+  "pos": "v. 改变，变化",
+  "kk": "tʃendʒ",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "tʃeɪndʒ"
+ },
+ {
+  "word": "orange",
+  "cat": "音标 · ʤ j",
+  "pos": "n. 橙，柑橘",
+  "kk": "ˈɔrɪndʒ",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈɒrɪndʒ"
+ },
+ {
+  "word": "village",
+  "cat": "音标 · ʤ j",
+  "pos": "n. 乡村，村庄",
+  "kk": "ˈvɪlɪdʒ",
+  "tip": "音素 ʤ（j）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈvɪlɪdʒ"
+ },
+ {
+  "word": "man",
+  "cat": "音标 · m m",
+  "pos": "n. 成年男子，男人",
+  "kk": "mæn",
+  "tip": "音素 m（m）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "mæn"
+ },
+ {
+  "word": "nine",
+  "cat": "音标 · n n",
+  "pos": "n. 九，九个",
+  "kk": "naɪn",
+  "tip": "音素 n（n）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "naɪn"
+ },
+ {
+  "word": "under",
+  "cat": "音标 · n n",
+  "pos": "prep. 在（或到、通过）……下面",
+  "kk": "ˈʌndɚ",
+  "tip": "音素 n（n）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈʌndə"
+ },
+ {
+  "word": "sing",
+  "cat": "音标 · ŋ ng",
+  "pos": "v. 唱（歌），演唱",
+  "kk": "sɪŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sɪŋ"
+ },
+ {
+  "word": "song",
+  "cat": "音标 · ŋ ng",
+  "pos": "n. 歌，歌曲",
+  "kk": "sɔŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sɒŋ"
+ },
+ {
+  "word": "long",
+  "cat": "音标 · ŋ ng",
+  "pos": "adj. 长的",
+  "kk": "lɔŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "lɒŋ"
+ },
+ {
+  "word": "king",
+  "cat": "音标 · ŋ ng",
+  "pos": "n. 君主，国王",
+  "kk": "kɪŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "kɪŋ"
+ },
+ {
+  "word": "ring",
+  "cat": "音标 · ŋ ng",
+  "pos": "n. 戒指，指环",
+  "kk": "rɪŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "rɪŋ"
+ },
+ {
+  "word": "wing",
+  "cat": "音标 · ŋ ng",
+  "pos": "n. （鸟、昆虫或蝙蝠的）翅膀，翼",
+  "kk": "wɪŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɪŋ"
+ },
+ {
+  "word": "bring",
+  "cat": "音标 · ŋ ng",
+  "pos": "v. 拿来，带来",
+  "kk": "brɪŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "brɪŋ"
+ },
+ {
+  "word": "spring",
+  "cat": "音标 · ŋ ng",
+  "pos": "n. 春天，春季",
+  "kk": "sprɪŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "sprɪŋ"
+ },
+ {
+  "word": "young",
+  "cat": "音标 · ŋ ng",
+  "pos": "adj. 幼小的，年轻的",
+  "kk": "jʌŋ",
+  "tip": "音素 ŋ（ng）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "jʌŋ"
+ },
+ {
+  "word": "leg",
+  "cat": "音标 · l l",
+  "pos": "n. 腿",
+  "kk": "lɛɡ",
+  "tip": "音素 l（l）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "leɡ"
+ },
+ {
+  "word": "yes",
+  "cat": "音标 · j y",
+  "pos": "adv. 是，是的，对",
+  "kk": "jɛs",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "jes"
+ },
+ {
+  "word": "you",
+  "cat": "音标 · j y",
+  "pos": "pron. 你",
+  "kk": "/ju/",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "juː"
+ },
+ {
+  "word": "year",
+  "cat": "音标 · j y",
+  "pos": "n. 年，日历年",
+  "kk": "jɪr",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "jɪə; jɜː"
+ },
+ {
+  "word": "yellow",
+  "cat": "音标 · j y",
+  "pos": "adj. 黄的，黄色的",
+  "kk": "ˈjɛlo",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈjeləʊ"
+ },
+ {
+  "word": "your",
+  "cat": "音标 · j y",
+  "pos": "det. 你的，你们的",
+  "kk": "/jʊr/",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "jɔː; jə"
+ },
+ {
+  "word": "yesterday",
+  "cat": "音标 · j y",
+  "pos": "adv.  在昨天",
+  "kk": "/ˈjɛstərˌdeɪ/",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈjestədeɪ; ˈjestədi"
+ },
+ {
+  "word": "beyond",
+  "cat": "音标 · j y",
+  "pos": "prep. 在（或向）……较远的一边",
+  "kk": "bɪˈjɑnd",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "bɪˈjɒnd"
+ },
+ {
+  "word": "use",
+  "cat": "音标 · j y",
+  "pos": "v. 用，使用",
+  "kk": "/juz/",
+  "tip": "音素 j（y）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "juːz; juːs"
+ },
+ {
+  "word": "we",
+  "cat": "音标 · w w",
+  "pos": "pron. 我们（主格）",
+  "kk": "/wi/",
+  "tip": "音素 w（w）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wiː; wi"
+ },
+ {
+  "word": "want",
+  "cat": "音标 · w w",
+  "pos": "v. 想要，希望",
+  "kk": "wɑnt",
+  "tip": "音素 w（w）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "wɒnt"
+ },
+ {
+  "word": "window",
+  "cat": "音标 · w w",
+  "pos": "n. 窗，窗玻璃",
+  "kk": "ˈwɪndo",
+  "tip": "音素 w（w）",
+  "example": "",
+  "example_zh": "",
+  "example_kk": "",
+  "dj": "ˈwɪndəʊ"
  }
 ]
