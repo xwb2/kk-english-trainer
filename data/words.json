@@ -1,0 +1,572 @@
+[
+ {
+  "word": "however",
+  "cat": "连接与逻辑",
+  "pos": "adv. 然而、不过",
+  "kk": "haʊˈɛvɚ",
+  "tip": "转折。比 but 正式，陈述观点时用",
+  "example": "However, the data tells a different story.",
+  "example_zh": "然而，数据讲的是另一个故事。",
+  "example_kk": "haʊˈɛvɚ ˈdætə tɛlz ˈdɪfrənt ˈstɔrɪ"
+ },
+ {
+  "word": "although",
+  "cat": "连接与逻辑",
+  "pos": "conj. 虽然",
+  "kk": "ɔlˈðo",
+  "tip": "让步。前半句让一步，后半句才是重点",
+  "example": "Although it's cheap, it works well.",
+  "example_zh": "虽然便宜，但很好用。",
+  "example_kk": "ɔlˈðo ɪts tʃip ɪt wɝks wɛl"
+ },
+ {
+  "word": "therefore",
+  "cat": "连接与逻辑",
+  "pos": "adv. 因此",
+  "kk": "ˈðɛrfɔr",
+  "tip": "结论。前面给原因，后面给结论",
+  "example": "The sample was too small. Therefore, the result is unreliable.",
+  "example_zh": "样本太小，因此结论不可靠。",
+  "example_kk": "ˈsæmp(ə)l wɑz tu smɔl ˈðɛrfɔr rɪˈzʌlt ɪz ˌʌnrɪˈlaɪəb(ə)l"
+ },
+ {
+  "word": "meanwhile",
+  "cat": "连接与逻辑",
+  "pos": "adv. 与此同时",
+  "kk": "ˈminwaɪl",
+  "tip": "两条线并行时用",
+  "example": "Prices went up. Meanwhile, wages stayed flat.",
+  "example_zh": "物价涨了，与此同时工资没动。",
+  "example_kk": "ˈpraɪsɪz wɛnt ʌp ˈminwaɪl ˈwedʒɪz sted flæt"
+ },
+ {
+  "word": "otherwise",
+  "cat": "连接与逻辑",
+  "pos": "adv. 否则",
+  "kk": "ˈʌðɚwaɪz",
+  "tip": "警告后果：前面是建议，后面是不照做的结果",
+  "example": "Write it down, otherwise you'll forget.",
+  "example_zh": "写下来，否则你会忘。",
+  "example_kk": "raɪt ɪt daʊn ˈʌðɚwaɪz jʊl fɚˈɡɛt"
+ },
+ {
+  "word": "besides",
+  "cat": "连接与逻辑",
+  "pos": "adv. 而且、再说",
+  "kk": "bɪˈsaɪdz",
+  "tip": "追加一条理由，语气比 moreover 轻松",
+  "example": "I don't want to go. Besides, it's raining.",
+  "example_zh": "我不想去。再说还下着雨。",
+  "example_kk": "aɪ dont wɑnt tɪ ɡo bɪˈsaɪdz ɪts ˈrenɪŋ"
+ },
+ {
+  "word": "in fact",
+  "cat": "连接与逻辑",
+  "pos": "其实、事实上",
+  "kk": "ɪn fækt",
+  "tip": "纠正对方的预期，比 actually 略书面",
+  "example": "It's not hard. In fact, it's quite simple.",
+  "example_zh": "这不难。其实挺简单。",
+  "example_kk": "ɪts nɑt hɑrd ɪn fækt ɪts kwaɪt ˈsɪmp(ə)l"
+ },
+ {
+  "word": "as long as",
+  "cat": "连接与逻辑",
+  "pos": "只要",
+  "kk": "/ɛz lɔŋ ɛz/",
+  "tip": "提条件：条件满足就成立",
+  "example": "As long as you stay calm, you'll be fine.",
+  "example_zh": "只要你保持冷静就没问题。",
+  "example_kk": "ɛz lɔŋ ɛz ju ste kɑm jʊl bi faɪn"
+ },
+ {
+  "word": "unless",
+  "cat": "连接与逻辑",
+  "pos": "除非",
+  "kk": "ənˈlɛs",
+  "tip": "反向条件：除了这个情况，其他都不成立",
+  "example": "I won't go unless you come with me.",
+  "example_zh": "除非你跟我一起，否则我不去。",
+  "example_kk": "aɪ wont ɡo ənˈlɛs ju kʌm wɪθ mi"
+ },
+ {
+  "word": "assume",
+  "cat": "观点与讨论",
+  "pos": "v. 假定、想当然认为",
+  "kk": "əˈsum",
+  "tip": "没证据就先认定。名词 assumption",
+  "example": "Don't assume it's true just because it's popular.",
+  "example_zh": "别因为它流行就想当然认为它对。",
+  "example_kk": "dont əˈsum ɪts tru dʒʌst bɪˈkəz, bɪˈkɔz ɪts ˈpɑpjəlɚ"
+ },
+ {
+  "word": "claim",
+  "cat": "观点与讨论",
+  "pos": "v./n. 声称、主张",
+  "kk": "klem",
+  "tip": "带怀疑色彩：他说了，但不一定真",
+  "example": "The company claims the product is safe.",
+  "example_zh": "公司声称这个产品是安全的。",
+  "example_kk": "ˈkʌmpənɪ klemz ˈprɑdʌkt ɪz sef"
+ },
+ {
+  "word": "evidence",
+  "cat": "观点与讨论",
+  "pos": "n. 证据",
+  "kk": "ˈɛvɪdəns",
+  "tip": "比 proof 弱，科研用词。不可数，不加 s",
+  "example": "There's no evidence that it works.",
+  "example_zh": "没有证据表明它有效。",
+  "example_kk": "ðɛrz no ˈɛvɪdəns ðæt ɪt wɝks"
+ },
+ {
+  "word": "argue",
+  "cat": "观点与讨论",
+  "pos": "v. 论证、主张",
+  "kk": "ˈɑrɡju",
+  "tip": "不是吵架，是\"提出理由支持某观点\"",
+  "example": "He argues that the system is broken.",
+  "example_zh": "他主张这个系统已经坏了。",
+  "example_kk": "hi ˈɑrgjuz ðæt ˈsɪstəm ɪz ˈbrokən"
+ },
+ {
+  "word": "suggest",
+  "cat": "观点与讨论",
+  "pos": "v. 表明、暗示",
+  "kk": "səˈdʒɛst",
+  "tip": "数据/研究 suggest = 结果指向什么，不是\"建议\"",
+  "example": "The results suggest a link between the two.",
+  "example_zh": "结果暗示两者之间存在关联。",
+  "example_kk": "rɪˈzʌlts səˈdʒɛst lɪŋk bɪˈtwin tu"
+ },
+ {
+  "word": "tend to",
+  "cat": "观点与讨论",
+  "pos": "倾向于",
+  "kk": "tɛnd tu",
+  "tip": "描述统计规律，不绝对",
+  "example": "People tend to overestimate their own skills.",
+  "example_zh": "人往往高估自己的技能。",
+  "example_kk": "ˈpip(ə)l tɛnd tɪ ˌovɚˈɛstɪmet ðɛr on skɪlz"
+ },
+ {
+  "word": "point out",
+  "cat": "观点与讨论",
+  "pos": "指出",
+  "kk": "pɔɪnt aʊt",
+  "tip": "提醒对方没注意到的事，中性不冒犯",
+  "example": "She pointed out a mistake in my report.",
+  "example_zh": "她指出了我报告里的一个错误。",
+  "example_kk": "ʃi ˈpɔɪntɪd aʊt mɪˈstek ɪn maɪ rɪˈpɔrt"
+ },
+ {
+  "word": "in my view",
+  "cat": "观点与讨论",
+  "pos": "在我看来",
+  "kk": "ɪn maɪ vju",
+  "tip": "亮明立场，比 I think 更有分量",
+  "example": "In my view, the risk is overstated.",
+  "example_zh": "在我看来，风险被夸大了。",
+  "example_kk": "ɪn maɪ vju rɪsk ɪz ˈoʊvərˌsteɪtɪd"
+ },
+ {
+  "word": "make sense",
+  "cat": "观点与讨论",
+  "pos": "说得通、有道理",
+  "kk": "mek sɛns",
+  "tip": "最高频的口语判断词，听不懂就说它",
+  "example": "That doesn't make sense to me.",
+  "example_zh": "这对我来说说不通。",
+  "example_kk": "ðæt ˈdʌznt mek sɛns tɪ mi"
+ },
+ {
+  "word": "be worth",
+  "cat": "观点与讨论",
+  "pos": "值得",
+  "kk": "/bi wərθ/",
+  "tip": "worth + 名词/动名词，后面不加 to",
+  "example": "It's worth reading twice.",
+  "example_zh": "这值得读两遍。",
+  "example_kk": "ɪts wɝθ ˈridɪŋ twaɪs"
+ },
+ {
+  "word": "increase",
+  "cat": "趋势与数据",
+  "pos": "v./n. 增加",
+  "kk": "ɪnˈkris",
+  "tip": "名词可数：an increase of 5%（涨了5%）",
+  "example": "Costs increased by 12 percent last year.",
+  "example_zh": "去年成本上升了 12%。",
+  "example_kk": "kɔsts ɪnˈkrist baɪ pɚˈsɛnt læst jɪr"
+ },
+ {
+  "word": "decline",
+  "cat": "趋势与数据",
+  "pos": "v./n. 下降、衰退",
+  "kk": "dɪˈklaɪn",
+  "tip": "decrease 的正式版；也指\"婉拒\"",
+  "example": "Sales declined for three quarters in a row.",
+  "example_zh": "销售额连续三个季度下滑。",
+  "example_kk": "ˈselz dɪˈklaɪnd fər θri ˈkwɔrtɚz ɪn ro"
+ },
+ {
+  "word": "significant",
+  "cat": "趋势与数据",
+  "pos": "adj. 显著的、重要的",
+  "kk": "sɪɡˈnɪfɪkənt",
+  "tip": "统计学里 = 不是偶然；别乱表示\"很大\"",
+  "example": "The difference is statistically significant.",
+  "example_zh": "这个差异在统计上显著。",
+  "example_kk": "ˈdɪfrəns ɪz stəˈtɪstɪklɪ sɪɡˈnɪfɪkənt"
+ },
+ {
+  "word": "average",
+  "cat": "趋势与数据",
+  "pos": "n./adj. 平均（的）",
+  "kk": "ˈævɚɪdʒ",
+  "tip": "on average = 平均而言",
+  "example": "On average, users spend 40 minutes a day.",
+  "example_zh": "平均而言，用户每天花 40 分钟。",
+  "example_kk": "ɑn ˈævɚɪdʒ ˈjʊzɚ spɛnd ˈmɪnɪts de"
+ },
+ {
+  "word": "estimate",
+  "cat": "趋势与数据",
+  "pos": "v./n. 估算",
+  "kk": "/ˈɛstəˌmeɪt/",
+  "tip": "核心词：不是精确值，是估出来",
+  "example": "We estimate the project will take six months.",
+  "example_zh": "我们估计这个项目要六个月。",
+  "example_kk": "wi ˈɛstəˌmeɪt ˈprɑʤɛkt wɪl tek sɪks mʌnθs"
+ },
+ {
+  "word": "account for",
+  "cat": "趋势与数据",
+  "pos": "占（比例）；解释",
+  "kk": "/əˈkaʊnt fər/",
+  "tip": "两个意思都会遇到，靠上下文判断",
+  "example": "Labor accounts for half of the total cost.",
+  "example_zh": "人工占总成本的一半。",
+  "example_kk": "ˈlebɚ əˈkaʊnts fər hæf əv ˈtot(ə)l kɔst"
+ },
+ {
+  "word": "roughly",
+  "cat": "趋势与数据",
+  "pos": "adv. 大约",
+  "kk": "ˈrʌflɪ",
+  "tip": "口语的\"大约\"，比 approximately 轻",
+  "example": "It costs roughly a thousand dollars.",
+  "example_zh": "这大概要一千美元。",
+  "example_kk": "ɪt kɔsts ˈrʌflɪ ˈθaʊz(ə)nd ˈdɔlərz"
+ },
+ {
+  "word": "sharp",
+  "cat": "趋势与数据",
+  "pos": "adj. 急剧的（变化）",
+  "kk": "ʃɑrp",
+  "tip": "形容曲线陡：a sharp rise 不是\"尖的上升\"",
+  "example": "There was a sharp drop in demand.",
+  "example_zh": "需求出现了急剧下降。",
+  "example_kk": "ðɛr wɑz ʃɑrp drɑp ɪn dɪˈmænd"
+ },
+ {
+  "word": "peak",
+  "cat": "趋势与数据",
+  "pos": "n./v. 峰值、达到顶点",
+  "kk": "pik",
+  "tip": "曲线最高那一点；at its peak = 在顶峰",
+  "example": "Traffic peaks around eight in the evening.",
+  "example_zh": "流量在晚上八点左右达到峰值。",
+  "example_kk": "ˈtræfɪk piks əˈraʊnd et ɪn ˈivnɪŋ"
+ },
+ {
+  "word": "cause",
+  "cat": "科普与科学",
+  "pos": "v./n. 导致；原因",
+  "kk": "kɔz",
+  "tip": "科学文章最常见因果词，比 lead to 直接",
+  "example": "Smoking causes lung cancer.",
+  "example_zh": "吸烟导致肺癌。",
+  "example_kk": "ˈsmokɪŋ ˈkɔzɪz lʌŋ ˈkænsɚ"
+ },
+ {
+  "word": "theory",
+  "cat": "科普与科学",
+  "pos": "n. 理论",
+  "kk": "ˈθiɚɪ",
+  "tip": "科学里的 theory = 经过检验的解释框架，不是瞎猜",
+  "example": "Evolution is a scientific theory, not a guess.",
+  "example_zh": "进化论是科学理论，不是瞎猜。",
+  "example_kk": "ˌɛvəˈluʃ(ə)n ɪz ˌsaɪənˈtɪfɪk ˈθiɚɪ nɑt ɡɛs"
+ },
+ {
+  "word": "hypothesis",
+  "cat": "科普与科学",
+  "pos": "n. 假说",
+  "kk": "haɪˈpɑθəsɪs",
+  "tip": "还没验证的猜想，可以被实验推翻",
+  "example": "The experiment tested a simple hypothesis.",
+  "example_zh": "这个实验检验了一个简单的假说。",
+  "example_kk": "ɪkˈspɛrɪmənt ˈtɛstɪd ˈsɪmp(ə)l haɪˈpɑθəsɪs"
+ },
+ {
+  "word": "observe",
+  "cat": "科普与科学",
+  "pos": "v. 观察、观测",
+  "kk": "əbˈzɝv",
+  "tip": "科研指观测；口语 = \"我注意到\"",
+  "example": "Researchers observed the same pattern in mice.",
+  "example_zh": "研究人员在老鼠身上观察到同样的模式。",
+  "example_kk": "ˈrisɝtʃɚz əbˈzɝvd sem ˈpætɚn ɪn maɪs"
+ },
+ {
+  "word": "measure",
+  "cat": "科普与科学",
+  "pos": "v. 测量",
+  "kk": "ˈmɛʒɚ",
+  "tip": "measure 做名词是\"措施\"，别搞混",
+  "example": "We cannot measure what we do not define.",
+  "example_zh": "定义不了的东西就测量不了。",
+  "example_kk": "wi ˈkænɑt ˈmɛʒɚ wʌt wi du nɑt dɪˈfaɪn"
+ },
+ {
+  "word": "relationship",
+  "cat": "科普与科学",
+  "pos": "n. 关系（统计上）",
+  "kk": "rɪˈleʃ(ə)nʃɪp",
+  "tip": "相关不等于因果：correlation is not causation",
+  "example": "They found a relationship between sleep and memory.",
+  "example_zh": "他们发现睡眠和记忆之间存在关联。",
+  "example_kk": "ðe faʊnd rɪˈleʃ(ə)nʃɪp bɪˈtwin slip ənd ˈmɛmɚɪ"
+ },
+ {
+  "word": "reliable",
+  "cat": "科普与科学",
+  "pos": "adj. 可靠的",
+  "kk": "rɪˈlaɪəb(ə)l",
+  "tip": "可重复得到同样的结果；反义 unreliable",
+  "example": "This method isn't reliable enough yet.",
+  "example_zh": "这个方法还不够可靠。",
+  "example_kk": "ðɪs ˈmɛθəd ˈɪz(ə)nt rɪˈlaɪəb(ə)l ɪˈnʌf jɛt"
+ },
+ {
+  "word": "factor",
+  "cat": "科普与科学",
+  "pos": "n. 因素",
+  "kk": "ˈfæktɚ",
+  "tip": "影响结果的一个变量",
+  "example": "Cost is only one factor in the decision.",
+  "example_zh": "成本只是决策中的一个因素。",
+  "example_kk": "kɔst ɪz ˈonlɪ wʌn ˈfæktɚ ɪn dɪˈsɪʒ(ə)n"
+ },
+ {
+  "word": "consequence",
+  "cat": "科普与科学",
+  "pos": "n. 后果",
+  "kk": "ˈkɑnsɪkwɛns",
+  "tip": "偏负面的\"结果\"，比 result 正式",
+  "example": "Few people thought about the long-term consequences.",
+  "example_zh": "很少有人考虑长期后果。",
+  "example_kk": "fju ˈpip(ə)l θɔt əˈbaʊt lɔŋ tɝm ˈkɑnsɪkwɛnsɪz"
+ },
+ {
+  "word": "fundamental",
+  "cat": "科普与科学",
+  "pos": "adj. 根本的、基础的",
+  "kk": "ˌfʌndəˈmɛnt(ə)l",
+  "tip": "比 basic 沉，指底层原理",
+  "example": "This is a fundamental misunderstanding.",
+  "example_zh": "这是一个根本性的误解。",
+  "example_kk": "ðɪs ɪz ˌfʌndəˈmɛnt(ə)l ˌmɪsʌndɚˈstændɪŋ"
+ },
+ {
+  "word": "frustrated",
+  "cat": "情绪与态度",
+  "pos": "adj. 挫败的、憋气",
+  "kk": "ˈfrʌstretɪd",
+  "tip": "想做成但做不到的那个劲，学外语最需要这个词",
+  "example": "I got frustrated and gave up.",
+  "example_zh": "我一沮丧就放弃了。",
+  "example_kk": "aɪ ɡɑt ˈfrʌstretɪd ənd ɡev ʌp"
+ },
+ {
+  "word": "overwhelmed",
+  "cat": "情绪与态度",
+  "pos": "adj. 被淹没的、应付不过来",
+  "kk": "ˌovɚˈwɛlmd",
+  "tip": "信息量或任务压过了能力",
+  "example": "There's too much information. I feel overwhelmed.",
+  "example_zh": "信息太多，我应付不过来。",
+  "example_kk": "ðɛrz tu mʌtʃ ˌɪnfɚˈmeʃ(ə)n aɪ fil ˌovɚˈwɛlmd"
+ },
+ {
+  "word": "confident",
+  "cat": "情绪与态度",
+  "pos": "adj. 有信心的",
+  "kk": "ˈkɑnfɪdənt",
+  "tip": "be confident about + 事；in + 人",
+  "example": "I'm not confident about my pronunciation.",
+  "example_zh": "我对自己的发音没信心。",
+  "example_kk": "aɪm nɑt ˈkɑnfɪdənt əˈbaʊt maɪ prəˌnʌnsɪˈeʃ(ə)n"
+ },
+ {
+  "word": "awkward",
+  "cat": "情绪与态度",
+  "pos": "adj. 尴尬的、别扭的",
+  "kk": "ˈɔkwɚd",
+  "tip": "不只是\"尴尬\"，也指\"不顺手、不顺口\"",
+  "example": "It felt awkward to speak in front of them.",
+  "example_zh": "在他们面前讲话感觉很别扭。",
+  "example_kk": "ɪt fɛlt ˈɔkwɚd tɪ spik ɪn frʌnt əv ðɛm"
+ },
+ {
+  "word": "make progress",
+  "cat": "情绪与态度",
+  "pos": "有进步",
+  "kk": "/meɪk ˈprɑˌgrɛs/",
+  "tip": "progress 不可数，不说 a progress",
+  "example": "I'm making progress, just slowly.",
+  "example_zh": "我在进步，只是慢。",
+  "example_kk": "aɪm ˈmekɪŋ ˈprɑɡrɛs dʒʌst ˈslolɪ"
+ },
+ {
+  "word": "get used to",
+  "cat": "情绪与态度",
+  "pos": "习惯于",
+  "kk": "ɡɛt juzd tu",
+  "tip": "used to do = 过去常做；be used to doing = 习惯",
+  "example": "I'm getting used to it now.",
+  "example_zh": "我现在慢慢习惯了。",
+  "example_kk": "aɪm ˈɡɛtɪŋ just tɪ ɪt naʊ"
+ },
+ {
+  "word": "figure out",
+  "cat": "情绪与态度",
+  "pos": "弄明白、想通",
+  "kk": "/ˈfɪgjər aʊt/",
+  "tip": "口语第一顺位的\"搞清楚\"",
+  "example": "I finally figured out how it works.",
+  "example_zh": "我终于弄明白它是怎么运作的了。",
+  "example_kk": "aɪ ˈfaɪnəlɪ ˈfɪɡjɚd aʊt haʊ ɪt wɝks"
+ },
+ {
+  "word": "give up",
+  "cat": "情绪与态度",
+  "pos": "放弃",
+  "kk": "ɡɪv ʌp",
+  "tip": "give up on + 人/事 = 对…不再抱希望",
+  "example": "Don't give up on it yet.",
+  "example_zh": "先别放弃它。",
+  "example_kk": "dont ɡɪv ʌp ɑn ɪt jɛt"
+ },
+ {
+  "word": "stick with",
+  "cat": "情绪与态度",
+  "pos": "坚持（不换）",
+  "kk": "stɪk wɪð",
+  "tip": "stick with + 计划/选择，含\"继续用同一个\"",
+  "example": "Stick with one method for a month.",
+  "example_zh": "一个方法坚持用一个月。",
+  "example_kk": "stɪk wɪθ wʌn ˈmɛθəd fər mʌnθ"
+ },
+ {
+  "word": "available",
+  "cat": "办事与沟通",
+  "pos": "adj. 可用的、有空的",
+  "kk": "əˈveləb(ə)l",
+  "tip": "问人有没有空、问东西有没有货都用它",
+  "example": "Are you available tomorrow morning?",
+  "example_zh": "你明天上午有空吗？",
+  "example_kk": "ər ju əˈveləb(ə)l təˈmɑro ˈmɔrnɪŋ"
+ },
+ {
+  "word": "arrange",
+  "cat": "办事与沟通",
+  "pos": "v. 安排",
+  "kk": "əˈrendʒ",
+  "tip": "比 plan 具体，含\"把各方协调好\"",
+  "example": "Can you arrange a meeting for next week?",
+  "example_zh": "你能安排下周开个会吗？",
+  "example_kk": "kən ju əˈrendʒ ˈmitɪŋ fər nɛkst wik"
+ },
+ {
+  "word": "confirm",
+  "cat": "办事与沟通",
+  "pos": "v. 确认",
+  "kk": "kənˈfɝm",
+  "tip": "口头或书面核对一遍",
+  "example": "Could you confirm the time by email?",
+  "example_zh": "你能邮件确认一下时间吗？",
+  "example_kk": "kʊd ju kənˈfɝm taɪm baɪ ˈimel"
+ },
+ {
+  "word": "cancel",
+  "cat": "办事与沟通",
+  "pos": "v. 取消",
+  "kk": "ˈkæns(ə)l",
+  "tip": "美式过去式 canceled，英式 cancelled，都看得懂",
+  "example": "I had to cancel the appointment.",
+  "example_zh": "我不得不取消了预约。",
+  "example_kk": "aɪ hæd tɪ ˈkæns(ə)l əˈpɔɪntmənt"
+ },
+ {
+  "word": "deadline",
+  "cat": "办事与沟通",
+  "pos": "n. 截止时间",
+  "kk": "ˈdɛdlaɪn",
+  "tip": "miss the deadline = 误期",
+  "example": "The deadline is Friday, so let's move.",
+  "example_zh": "截止是周五，我们得快。",
+  "example_kk": "ˈdɛdlaɪn ɪz ˈfraɪde so lɛts muv"
+ },
+ {
+  "word": "remind",
+  "cat": "办事与沟通",
+  "pos": "v. 提醒",
+  "kk": "rɪˈmaɪnd",
+  "tip": "remind sb of sth = 让某人想起某事",
+  "example": "Remind me to call him later.",
+  "example_zh": "提醒我晚点给他打电话。",
+  "example_kk": "rɪˈmaɪnd mi tɪ kɔl ɪm ˈletɚ"
+ },
+ {
+  "word": "mention",
+  "cat": "办事与沟通",
+  "pos": "v. 提到",
+  "kk": "ˈmɛnʃ(ə)n",
+  "tip": "轻描淡写地说到，不展开",
+  "example": "She mentioned something about a new project.",
+  "example_zh": "她提到过一个新项目的事。",
+  "example_kk": "ʃi ˈmɛnʃ(ə)nd ˈsʌmθɪŋ əˈbaʊt nu ˈprɑʤɛkt"
+ },
+ {
+  "word": "attachment",
+  "cat": "办事与沟通",
+  "pos": "n. 附件",
+  "kk": "əˈtætʃmənt",
+  "tip": "邮件里那个附件的正式说法",
+  "example": "I can't open the attachment you sent.",
+  "example_zh": "你发的附件我打不开。",
+  "example_kk": "aɪ kænt ˈopən əˈtætʃmənt ju sɛnt"
+ },
+ {
+  "word": "follow up",
+  "cat": "办事与沟通",
+  "pos": "跟进",
+  "kk": "/ˈfɑloʊ əp/",
+  "tip": "问进展的通用动作，商务常用",
+  "example": "I'll follow up with them tomorrow.",
+  "example_zh": "我明天跟他们跟进一下。",
+  "example_kk": "aɪl ˈfɑlo ʌp wɪθ ðɛm təˈmɑro"
+ },
+ {
+  "word": "in advance",
+  "cat": "办事与沟通",
+  "pos": "提前",
+  "kk": "/ɪn ədˈvæns/",
+  "tip": "预订、准备类场景必用",
+  "example": "Please let me know in advance.",
+  "example_zh": "请提前告诉我。",
+  "example_kk": "pliz lɛt mi no ɪn ədˈvæns"
+ }
+]

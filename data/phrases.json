@@ -1,0 +1,282 @@
+[
+ {
+  "cat": "打招呼与开场",
+  "en": "How's it going?",
+  "zh": "最近怎么样？",
+  "when": "熟人见面，比 How are you 自然得多",
+  "kk": "haʊz ɪt ˈɡoɪŋ",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "打招呼与开场",
+  "en": "What have you been up to?",
+  "zh": "你最近在忙什么？",
+  "when": "好久没见，问对方最近在干什么",
+  "kk": "wʌt hæv ju bɪn ʌp tɪ",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "打招呼与开场",
+  "en": "Long time no see.",
+  "zh": "好久不见。",
+  "when": "轻松场合，本来就是中式英语被英语吸收了",
+  "kk": "lɔŋ taɪm no si",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "打招呼与开场",
+  "en": "Good to see you again.",
+  "zh": "很高兴又见到你。",
+  "when": "第二次见面用，别再用 Nice to meet you",
+  "kk": "ɡʊd tɪ si ju əˈɡɛn",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "打招呼与开场",
+  "en": "How do you do?",
+  "zh": "初次见面，幸会。",
+  "when": "非常正式，现在少用；别答 I do fine",
+  "kk": "haʊ du ju du",
+  "levels": "语体：正式"
+ },
+ {
+  "cat": "填充词（说话时的缓冲）",
+  "en": "Well, ...",
+  "zh": "嗯……这么说吧",
+  "when": "想争取半秒钟想词，最自然的开头",
+  "kk": "wɛl",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "填充词（说话时的缓冲）",
+  "en": "You know, ...",
+  "zh": "你知道吧，",
+  "when": "确认对方跟得上你的思路",
+  "kk": "ju no",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "填充词（说话时的缓冲）",
+  "en": "I mean, ...",
+  "zh": "我是说，",
+  "when": "要修正上一句话时用",
+  "kk": "aɪ min",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "填充词（说话时的缓冲）",
+  "en": "Let me think.",
+  "zh": "让我想想。",
+  "when": "想不出来就明说，比硬撑沉默好",
+  "kk": "lɛt mi θɪŋk",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "填充词（说话时的缓冲）",
+  "en": "How should I put it?",
+  "zh": "这该怎么说呢？",
+  "when": "找不到合适说法时的万能出口",
+  "kk": "haʊ ʃʊd aɪ pʊt ɪt",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "争取时间与澄清",
+  "en": "Sorry, could you say that again?",
+  "zh": "抱歉，你再说一遍好吗？",
+  "when": "没听清时的第一句话",
+  "kk": "ˈsɑrɪ kʊd ju se ðæt əˈɡɛn",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "争取时间与澄清",
+  "en": "Could you speak a little slower?",
+  "zh": "你能说慢一点吗？",
+  "when": "对方语速太快，直接讲",
+  "kk": "kʊd ju spik ˈlɪt(ə)l ˈsloɚ",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "争取时间与澄清",
+  "en": "What do you mean by ...?",
+  "zh": "你说的……是什么意思？",
+  "when": "针对某个词追问，比 What 更精确",
+  "kk": "wʌt du ju min baɪ",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "争取时间与澄清",
+  "en": "Do you mean ... or ...?",
+  "zh": "你是指……还是……？",
+  "when": "把两种理解摆出来让对方选",
+  "kk": "du ju min ɔr",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "争取时间与澄清",
+  "en": "Let me make sure I got that right.",
+  "zh": "我确认一下我理解对了。",
+  "when": "复述前先说这句，显得专业",
+  "kk": "lɛt mi mek ʃʊr aɪ ɡɑt ðæt raɪt",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "询问与请求",
+  "en": "Could you do me a favor?",
+  "zh": "能帮我个忙吗？",
+  "when": "开口请人帮忙的标准句",
+  "kk": "kʊd ju du mi ˈfevɚ",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "询问与请求",
+  "en": "Would it be possible to ...?",
+  "zh": "有可能……吗？",
+  "when": "礼貌度最高的请求句式",
+  "kk": "wʊd ɪt bi ˈpɑsəb(ə)l tɪ",
+  "levels": "语体：正式"
+ },
+ {
+  "cat": "询问与请求",
+  "en": "I was wondering if ...",
+  "zh": "我在想是不是可以……",
+  "when": "把请求包一层，显得不唐突",
+  "kk": "aɪ wɑz ˈwʌndɚɪŋ ɪf",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "询问与请求",
+  "en": "Do you mind if I ...?",
+  "zh": "我……你介意吗？",
+  "when": "注意：同意要答 No，不是 Yes",
+  "kk": "du ju maɪnd ɪf aɪ",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "询问与请求",
+  "en": "What would you suggest?",
+  "zh": "你会建议怎么做？",
+  "when": "请对方给方案，比 What should I do 更尊重",
+  "kk": "wʌt wʊd ju səˈdʒɛst",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "同意与不同意",
+  "en": "That makes sense.",
+  "zh": "有道理。",
+  "when": "最常见的轻量同意",
+  "kk": "ðæt meks sɛns",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "同意与不同意",
+  "en": "I see your point, but ...",
+  "zh": "我明白你的意思，不过……",
+  "when": "先接住对方再反驳，不冒犯",
+  "kk": "aɪ si jʊr pɔɪnt bət",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "同意与不同意",
+  "en": "I'm not sure I agree.",
+  "zh": "我不太同意。",
+  "when": "温和的反对，比 You are wrong 好得多",
+  "kk": "aɪm nɑt ʃʊr aɪ əˈɡri",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "同意与不同意",
+  "en": "That's a fair point.",
+  "zh": "这话说得在理。",
+  "when": "承认对方说得对、自己保留意见时用",
+  "kk": "ðæts fɛr pɔɪnt",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "同意与不同意",
+  "en": "Let's agree to disagree.",
+  "zh": "各保留意见吧。",
+  "when": "争不出结果时体面收场",
+  "kk": "lɛts əˈɡri tɪ ˌdɪsəˈɡri",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "结束与告别",
+  "en": "I'd better get going.",
+  "zh": "我得走了。",
+  "when": "告别开场句，比 I must go 自然",
+  "kk": "aɪd ˈbɛtɚ ɡɛt ˈɡoɪŋ",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "结束与告别",
+  "en": "Let's catch up soon.",
+  "zh": "改天再聊。",
+  "when": "客气收尾，不一定真约",
+  "kk": "lɛts kætʃ ʌp sun",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "结束与告别",
+  "en": "Thanks for your time.",
+  "zh": "谢谢你抽时间。",
+  "when": "会议或请教结束时用",
+  "kk": "θæŋks fər jʊr taɪm",
+  "levels": "语体：正式"
+ },
+ {
+  "cat": "结束与告别",
+  "en": "I'll be in touch.",
+  "zh": "我会联系你。",
+  "when": "工作场合收尾，含\"后面还有事\"",
+  "kk": "aɪl bi ɪn tʌtʃ",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "结束与告别",
+  "en": "Take care.",
+  "zh": "保重。",
+  "when": "万能告别，性别年龄都不挑",
+  "kk": "tek kɛr",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "正式与非正式对照",
+  "en": "I would like to + 动词",
+  "zh": "我想要……",
+  "when": "正式；口语直接说 I want to",
+  "kk": "aɪ wʊd laɪk tɪ",
+  "levels": "语体：正式"
+ },
+ {
+  "cat": "正式与非正式对照",
+  "en": "Could you please + 动词",
+  "zh": "请你……好吗",
+  "when": "正式；口语用 Can you",
+  "kk": "kʊd ju pliz",
+  "levels": "语体：正式"
+ },
+ {
+  "cat": "正式与非正式对照",
+  "en": "I'm afraid ...",
+  "zh": "恐怕……",
+  "when": "礼貌的坏消息开场",
+  "kk": "aɪm əˈfred",
+  "levels": "语体：中性"
+ },
+ {
+  "cat": "正式与非正式对照",
+  "en": "Just a heads-up, ...",
+  "zh": "先提醒你一下，",
+  "when": "工作口语，提前告知风险或变化",
+  "kk": "dʒʌst ˈhɛdz ʌp",
+  "levels": "语体：非正式"
+ },
+ {
+  "cat": "正式与非正式对照",
+  "en": "At your earliest convenience",
+  "zh": "你有空尽快",
+  "when": "邮件正式收尾；口语别这么说",
+  "kk": "æt jʊr ˈɝlɪɪst kənˈvinɪəns",
+  "levels": "语体：正式"
+ }
+]

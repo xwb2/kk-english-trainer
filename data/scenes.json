@@ -1,0 +1,226 @@
+[
+ {
+  "title": "① 初次见外国同行（会议上）",
+  "setting": "场景：行业会议茶歇，对方是你没见过的参会者。目标：30 秒自我介绍 + 一个问题。",
+  "lines": [
+   {
+    "who": "你",
+    "en": "Hi, I'm Alex. I work in project coordination.",
+    "zh": "嗨，我叫 Alex，做项目协调。",
+    "tip": "自我介绍只给名字+领域，不用讲履历",
+    "kk": "haɪ aɪm zu aɪ wɝk ɪn kɔst ˌɛndʒɪˈnɪrɪŋ"
+   },
+   {
+    "who": "对方",
+    "en": "Nice to meet you. What brings you here?",
+    "zh": "很高兴认识你。你怎么会来这儿？",
+    "tip": "What brings you here = 你为什么来",
+    "kk": "naɪs tɪ mit ju wʌt brɪŋz ju hɪr"
+   },
+   {
+    "who": "你",
+    "en": "I'm here for the AI session. I'm curious how it changes project planning.",
+    "zh": "我来听 AI 那场。我很好奇它会怎么改变项目规划。",
+    "tip": "I'm curious how... 是最安全的提问开场",
+    "kk": "aɪm hɪr fər ˌe ˈaɪ ˈsɛʃ(ə)n aɪm ˈkjʊrɪəs haʊ ɪt ˈtʃendʒɪz kɔst ˌɛstɪˈmeʃn"
+   },
+   {
+    "who": "对方",
+    "en": "Interesting. Most people are worried about jobs.",
+    "zh": "有意思。多数人担心的是岗位。",
+    "tip": "听到 most people 时可以顺着接",
+    "kk": "ˈɪntrəstɪŋ most ˈpip(ə)l ər ˈwɝɪd əˈbaʊt dʒɑbz"
+   },
+   {
+    "who": "你",
+    "en": "That's a fair point. But I think it's more about tools than jobs.",
+    "zh": "这话在理。不过我觉得这更多是工具问题，不是岗位问题。",
+    "tip": "That's a fair point + But 是你最该会的组合",
+    "kk": "ðæts fɛr pɔɪnt bət aɪ θɪŋk ɪts mɔr əˈbaʊt tulz ðən dʒɑbz"
+   },
+   {
+    "who": "对方",
+    "en": "I see your point. It's hard to say at this stage.",
+    "zh": "我明白你的意思。这个阶段很难说。",
+    "tip": "It's hard to say = 说不准，收尾很自然",
+    "kk": "aɪ si jʊr pɔɪnt ɪts hɑrd tɪ se æt ðɪs stedʒ"
+   }
+  ],
+  "note": "这段只用了 3 个句型：I'm curious how... / That's a fair point / I see your point。练到不用想就能说出来，比背 200 个词有用。"
+ },
+ {
+  "title": "② 邮件 / 消息里追问进度",
+  "setting": "场景：你发的东西对方两天没回，要问但又不能催得太硬。",
+  "lines": [
+   {
+    "who": "你",
+    "en": "Hi, just following up on the report I sent on Monday.",
+    "zh": "你好，跟进一下我周一流发出的那份报告。",
+    "tip": "just following up on 是标准礼貌催促",
+    "kk": "haɪ dʒʌst ˈfɑloɪŋ ʌp ɑn rɪˈpɔrt aɪ sɛnt ɑn ˈmənˌdeɪ"
+   },
+   {
+    "who": "对方",
+    "en": "Sorry, I've been swamped. I'll look at it today.",
+    "zh": "抱歉，我一直忙不过来。我今天看。",
+    "tip": "swamped = 忙到被淹没，比 busy 更真实",
+    "kk": "ˈsɑrɪ aɪv bɪn swɔmpt aɪl lʊk æt ɪt təˈde"
+   },
+   {
+    "who": "你",
+    "en": "No worries. Let me know if anything is unclear.",
+    "zh": "没事。有不明确的地方告诉我。",
+    "tip": "No worries. = 美式最常用的\"没关系\"",
+    "kk": "no ˈwʌrɪs lɛt mi no ɪf ˈɛnɪθɪŋ ɪz ˌʌnˈklɪr"
+   },
+   {
+    "who": "对方",
+    "en": "Will do. Is the deadline still Friday?",
+    "zh": "好的。截止还是周五吗？",
+    "tip": "Will do = 我会的，口语高频",
+    "kk": "wɪl du ɪz ˈdɛdlaɪn stɪl ˈfraɪde"
+   },
+   {
+    "who": "你",
+    "en": "Yes, but let me know in advance if you need more time.",
+    "zh": "是，但如果需要更多时间，请提前告诉我。",
+    "tip": "in advance 让催变成商量",
+    "kk": "jɛs bət lɛt mi no ɪn ədˈvæns ɪf ju nid mɔr taɪm"
+   }
+  ],
+  "note": "商务沟通三句：just following up on / let me know if / let me know in advance。这三句能覆盖一半的工作线上沟通。"
+ },
+ {
+  "title": "③ 听讲座没听懂，提问",
+  "setting": "场景：英文讲座后有提问环节，你没完全听懂，想提问又怕显得蠢。",
+  "lines": [
+   {
+    "who": "你",
+    "en": "Thanks for the talk. I have a quick question.",
+    "zh": "谢谢你的讲座。我有个简短的问题。",
+    "tip": "a quick question 让对方放松，也给你留时间",
+    "kk": "θæŋks fər tɔk aɪ hæv kwɪk ˈkwɛstʃən"
+   },
+   {
+    "who": "你",
+    "en": "You mentioned the sample was small. How reliable are the results?",
+    "zh": "你提到样本很小。这些结果的可靠性如何？",
+    "tip": "先复述对方一句再提问，显得你听懂了",
+    "kk": "ju ˈmɛnʃ(ə)nd ˈsæmp(ə)l wɑz smɔl haʊ rɪˈlaɪəb(ə)l ər rɪˈzʌlts"
+   },
+   {
+    "who": "讲者",
+    "en": "Good question. We're cautious about any strong claim.",
+    "zh": "好问题。我们对任何强结论都保持谨慎。",
+    "tip": "cautious about = 对…保持谨慎",
+    "kk": "ɡʊd ˈkwɛstʃən wɪr ˈkɔʃəs əˈbaʊt ˈɛnɪ strɔŋ klem"
+   },
+   {
+    "who": "你",
+    "en": "So the finding is suggestive rather than conclusive?",
+    "zh": "所以这个发现是提示性的，而不是定论？",
+    "tip": "suggestive / conclusive 是科普文章高频词",
+    "kk": "so ˈfaɪndɪŋ ɪz səˈdʒɛstɪv ˈræðɚ ðən kənˈklusɪv"
+   },
+   {
+    "who": "讲者",
+    "en": "Exactly. It points to a pattern, but it's not proof.",
+    "zh": "正是。它指向一种模式，但不是证据。",
+    "tip": "points to a pattern but not proof — 记整句",
+    "kk": "ɪɡˈzæktlɪ ɪt pɔɪnts tɪ ˈpætɚn bət ɪts nɑt pruf"
+   }
+  ],
+  "note": "提问万能结构：谢谢 → 复述对方一句 → 问一个具体点。不会的词就用 suggestive / conclusive / reliable 这类\"程度词\"绕过去。"
+ },
+ {
+  "title": "④ 说英语卡住了怎么办",
+  "setting": "场景：对方说得快、你不会那个词、或者一下没听懂。这场景练的是\"撑住不慌\"。",
+  "lines": [
+   {
+    "who": "你",
+    "en": "Sorry, I didn't catch that. Could you say it again?",
+    "zh": "抱歉，我没听清。你再说一遍好吗？",
+    "tip": "didn't catch that = 没听清，最常用",
+    "kk": "ˈsɑrɪ aɪ ˈdɪd(ə)nt kætʃ ðæt kʊd ju se ɪt əˈɡɛn"
+   },
+   {
+    "who": "你",
+    "en": "I don't know the word in English. It's like a tool for measuring.",
+    "zh": "我不知道这个词英文怎么说。有点像……一个测量的工具。",
+    "tip": "不会词就描述功能，对方会帮你补",
+    "kk": "aɪ dont no wɝd ɪn ˈɪŋɡlɪʃ ɪts laɪk tul fər ˈmɛʒɚɪŋ"
+   },
+   {
+    "who": "对方",
+    "en": "You mean a gauge?",
+    "zh": "你说的是 gauge（量规）吗？",
+    "tip": "这是最好的学词时机，当场记住",
+    "kk": "ju min ɡedʒ"
+   },
+   {
+    "who": "你",
+    "en": "Yes, gauge. Thanks. So how do you use a gauge here?",
+    "zh": "对，gauge。谢谢。那这里怎么用 gauge？",
+    "tip": "重复一遍新词再继续，记忆才落得下",
+    "kk": "jɛs ɡedʒ θæŋks so haʊ du ju juz ɡedʒ hɪr"
+   },
+   {
+    "who": "你",
+    "en": "Let me make sure I got that right. You said the cost doubled?",
+    "zh": "我确认一下我理解对了。你说成本翻了一倍？",
+    "tip": "不确定就复述，永远比装懂安全",
+    "kk": "lɛt mi mek ʃʊr aɪ ɡɑt ðæt raɪt ju sɛd kɔst ˈdʌbld"
+   }
+  ],
+  "note": "卡住的三个救命句：didn't catch that / I don't know the word in English / Let me make sure I got that right。这三句练熟了，你就不怕开口了。"
+ },
+ {
+  "title": "⑤ 聊孩子读书 / 家庭教育（饭桌闲聊）",
+  "setting": "场景：饭桌上聊到家庭，这是最容易卡住、也最容易拉近关系的部分。",
+  "lines": [
+   {
+    "who": "对方",
+    "en": "Do you have kids?",
+    "zh": "你有孩子吗？",
+    "tip": "闲聊的标准入口",
+    "kk": "du ju hæv kɪdz"
+   },
+   {
+    "who": "你",
+    "en": "One son. He's in graduate school, studying math.",
+    "zh": "一个儿子。他在读研，学数学。",
+    "tip": "in graduate school = 在读研究生",
+    "kk": "wʌn sʌn hiz ɪn ˈgræʤəˌweɪt skul ˈstʌdɪɪŋ mæθ"
+   },
+   {
+    "who": "对方",
+    "en": "That's impressive. Does he want to do a PhD?",
+    "zh": "厉害。他想读博吗？",
+    "tip": "impressive 是这类场合的标配回应",
+    "kk": "ðæts ɪmˈprɛsɪv dʌz hi wɑnt tɪ du ˌpi etʃ ˈdi"
+   },
+   {
+    "who": "你",
+    "en": "He's thinking about it. He wants to do it in Europe.",
+    "zh": "他在考虑。他想去欧洲读。",
+    "tip": "He's thinking about it = 还在考虑，不把话说死",
+    "kk": "hiz ˈθɪŋkɪŋ əˈbaʊt ɪt hi ˈwɒnts tɪ du ɪt ɪn ˈjʊrəp"
+   },
+   {
+    "who": "对方",
+    "en": "Europe is a good choice for that field.",
+    "zh": "这个领域欧洲是不错的选择。",
+    "tip": "寒暄时给个轻判断就够了",
+    "kk": "ˈjʊrəp ɪz ɡʊd tʃɔɪs fər ðæt fild"
+   },
+   {
+    "who": "你",
+    "en": "That's what we hear. He's working on the applications now.",
+    "zh": "我们听到的也是这样。他现在在准备申请。",
+    "tip": "That's what we hear = 我们听说的也是这样",
+    "kk": "ðæts wʌt wi hɪr hiz ˈwɝkɪŋ ɑn ˌæpləˈkɛɪʃ(ə)nz   naʊ"
+   }
+  ],
+  "note": "聊孩子只需要三个结构：One son / He's in ... / He's thinking about it。不用形容词堆，把事说清楚就够了。"
+ }
+]
