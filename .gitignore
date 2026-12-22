@@ -7,3 +7,4 @@ cache.json
 .env
 .venv/
 grab.py
+data_src/

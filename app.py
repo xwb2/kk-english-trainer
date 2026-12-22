@@ -308,9 +308,20 @@ class App:
         bar = tk.Frame(p, bg=BG)
         bar.pack(fill='x', padx=10, pady=(14, 8))
 
+        # 两级筛选：先选学段（小学/初中/音标/话题），再选册·单元
+        self.stage_var = tk.StringVar(value='全部')
+        self.reg(tk.Label(bar, text='学段', bg=BG, fg=MUTED), 'small').pack(side='left', padx=(0, 4))
+        self.stage_box = ttk.Combobox(bar, textvariable=self.stage_var, state='readonly',
+                                      width=7, font=f['body'])
+        self.stage_box.pack(side='left', ipady=4)
+        self.stage_box.bind('<<ComboboxSelected>>', lambda e: self._on_stage_change())
+        self._font_binds.append((self.stage_box, 'body'))
+        self._combo_popdown_fix(self.stage_box)
+
+        self.reg(tk.Label(bar, text='单元', bg=BG, fg=MUTED), 'small').pack(side='left', padx=(8, 4))
         self.cat_var = tk.StringVar(value='全部')
         self.cat_box = ttk.Combobox(bar, textvariable=self.cat_var, state='readonly',
-                                    width=12, font=f['body'])
+                                    width=18, font=f['body'])
         self.cat_box.pack(side='left', ipady=4)
         self.cat_box.bind('<<ComboboxSelected>>', lambda e: self.reload_bank())
         self._font_binds.append((self.cat_box, 'body'))
@@ -440,13 +451,42 @@ class App:
     def _key_enter(self):
         self.reveal()
 
+    @staticmethod
+    def stage_of(cat):
+        """分类 → 学段：小学 / 初中 / 音标 / 话题"""
+        c = cat or ''
+        for key in ('小学', '初中', '音标'):
+            if c.startswith(key):
+                return key
+        return '话题'
+
+    def _on_stage_change(self):
+        self.cat_var.set('全部')
+        self.reload_bank()
+
     def reload_bank(self):
-        cats = ['全部'] + sorted({w.get('cat', '未分类') for w in self.words})
+        # 学段列表
+        stages = ['全部']
+        for s in ('小学', '初中', '音标', '话题'):
+            if any(self.stage_of(w.get('cat', '')) == s for w in self.words):
+                stages.append(s)
+        self.stage_box['values'] = stages
+        if self.stage_var.get() not in stages:
+            self.stage_var.set('全部')
+
+        # 当前学段下的分类列表
+        stage = self.stage_var.get()
+        cats = ['全部'] + sorted({
+            w.get('cat', '未分类') for w in self.words
+            if stage == '全部' or self.stage_of(w.get('cat', '')) == stage})
         self.cat_box['values'] = cats
         if self.cat_var.get() not in cats:
             self.cat_var.set('全部')
+
         cat = self.cat_var.get()
-        pool = [w for w in self.words if cat == '全部' or w.get('cat') == cat]
+        pool = [w for w in self.words
+                if (stage == '全部' or self.stage_of(w.get('cat', '')) == stage)
+                and (cat == '全部' or w.get('cat') == cat)]
         known = set(self.prog.get('known', []))
         pool = [w for w in pool if w['word'] not in known]
         random.shuffle(pool)
