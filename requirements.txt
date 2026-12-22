@@ -1,1 +1,2 @@
-tkinter
+# 本工具只用 Python 标准库（tkinter 自带），无需 pip install。
+# 装好 Python 3.8+ 就能跑：https://www.python.org/downloads/
