@@ -312,11 +312,11 @@ class App:
         self._card_canvas.pack(side='left', fill='both', expand=True)
 
         card = tk.Frame(self._card_canvas, bg=CARD)
-        self._card_win = self._card_canvas.create_window((0, 0), window=card, anchor='n')
+        self._card_win = self._card_canvas.create_window((0, 0), window=card, anchor='nw')
         card.bind('<Configure>', lambda e: self._card_canvas.configure(
             scrollregion=self._card_canvas.bbox('all')))
         self._card_canvas.bind('<Configure>', lambda e: self._card_canvas.itemconfig(
-            self._card_win, width=e.width))
+            self._card_win, width=max(1, e.width - 2)))
         # 鼠标滚轮滚动卡片
         self._card_canvas.bind_all(
             '<MouseWheel>', lambda e: self._card_canvas.yview_scroll(int(-e.delta / 120), 'units'))
@@ -349,6 +349,7 @@ class App:
 
         row = tk.Frame(card, bg=CARD)
         row.pack(pady=(8, 12))
+        self._btn_row = row
         self.reg(tk.Button(row, text='🔊 读单词', bg=CARD, fg=FG, relief='flat',
                            highlightbackground=LINE, highlightthickness=1, cursor='hand2',
                            command=lambda: self.say(self.cur_word(), False)), 'body'
@@ -415,10 +416,9 @@ class App:
         self.revealed = False
         self.word_lbl.config(text=w['word'])
         self.kk_lbl.config(text=w.get('kk', ''))
-        self.pos_lbl.config(text='')
-        self.tip_lbl.config(text='')
-        self.ex_lbl.config(text='')
-        self.ex_kk.config(text='')
+        for lbl in (self.pos_lbl, self.tip_lbl, self.ex_lbl, self.ex_kk):
+            lbl.config(text='')
+            lbl.pack_forget()
         self.mask_btn.config(text='点击 / 按 Enter 显示释义  ▼')
         try:
             self._card_canvas.yview_moveto(0)
@@ -435,6 +435,12 @@ class App:
         self.ex_lbl.config(text=w.get('example', '') + '\n' + w.get('example_zh', ''))
         self.ex_kk.config(text=w.get('example_kk', ''))
         self.mask_btn.config(text='')
+        # 空文本时 Label 仍占一行高（44~65px）→ 只有有内容才 pack，避免卡片底部一大片空白
+        # 必须 before=按钮行：重新 pack 会排到末尾，把按钮行顶到中间
+        self.pos_lbl.pack(pady=(10, 2), before=self._btn_row)
+        self.tip_lbl.pack(pady=(8, 2), before=self._btn_row)
+        self.ex_lbl.pack(pady=(8, 2), before=self._btn_row)
+        self.ex_kk.pack(pady=(2, 6), before=self._btn_row)
         try:
             self._card_canvas.yview_moveto(0)
         except Exception:
@@ -531,6 +537,7 @@ class App:
 
         self.phrase_txt = tk.Text(right, font=f['body'], bg=CARD, fg=FG, relief='flat',
                                   wrap='word', padx=22, pady=18, spacing1=4, spacing3=12,
+                                  height=1, width=1,
                                   highlightthickness=1, highlightbackground=LINE)
         self.phrase_txt.pack(side='top', fill='both', expand=True, pady=(0, 10))
         self.phrase_txt.bind('<Key>', lambda e: 'break')
@@ -625,6 +632,7 @@ class App:
 
         self.scene_txt = tk.Text(p, font=f['body'], bg=CARD, fg=FG, relief='flat',
                                  wrap='word', padx=24, pady=18, spacing1=4, spacing3=12,
+                                 height=1, width=1,
                                  highlightthickness=1, highlightbackground=LINE)
         self.scene_txt.pack(side='top', fill='both', expand=True, padx=12, pady=10)
         self.scene_txt.bind('<Key>', lambda e: 'break')
