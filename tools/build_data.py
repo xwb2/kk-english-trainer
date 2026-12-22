@@ -6,7 +6,7 @@
 """
 import os, sys, json, re
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # 项目根（脚本在 tools/ 下）
 sys.path.insert(0, HERE)  # kk.py 已随项目附带
 import kk
 import eng_to_ipa as eipa

@@ -102,25 +102,37 @@ Windows 直接双击 `启动.bat`。需要 Python 3.9+（自带 tkinter）。
 ```
 app.py           主界面（Tkinter，3 个标签页）
 kk.py            KK 音标转换 + 查询 + 发音
-importer.py      导入词表 / 导出 CSV
-build_data.py    词库构建脚本（数据源/模板）
-fill_kk.py       批量补音标
-fill_zh.py       批量补中文释义
-build_phoneme_words.py  按音素补例词
-build_pep_words.py      人教版小学-初中词库导入
-fill_kk_all.py          批量补 KK 音标
-data/words.json        单词库
+importer.py      导入词表 / 导出 CSV / 合并改错补丁
+data/words.json        单词库（2868 词）
 data/phrases.json      表达库
 data/scenes.json       场景对话库
+docs/            界面截图
+tools/           构建词库用的脚本（普通使用不需要，见下）
 requirements.txt
 ```
+
+### tools/ —— 只是构建过程，不影响使用
+
+```
+tools/build_data.py           词库骨架（数据源/模板）
+tools/build_phoneme_words.py  按音素补例词
+tools/build_pep_words.py      人教版小学-初中词库导入
+tools/fill_kk.py              批量补音标
+tools/fill_kk_all.py          批量补 KK 音标
+tools/fill_zh.py              批量补中文释义
+tools/rebuild_zh.py           用有道词典重建全部释义
+tools/fix_zh.py               人工释义修正表（800+ 条，教材常用义）
+```
+
+在项目根目录跑：`python tools/fix_zh.py`。**`tools/fix_zh.py` 里那张修正表是词库质量的底账**——
+每次发现新的错误释义，就往表里加一条，下次重建词库不会被覆盖掉。
 
 ## 数据与缓存
 
 - 词库是纯 JSON，**改词库不用改代码**，直接编辑 `data/*.json`
 - 查询缓存 `cache.json`、发音缓存 `voice_cache/`、个人进度 `data/progress.json` 都**不入库**，首次运行自动生成
 - 音标/发音依赖在线词典与 TTS 接口；断网时用本地缓存，新词查不到
-- `build_data.py` 重建词库需要额外安装 `eng_to_ipa`
+- `tools/build_data.py` 重建词库需要额外安装 `eng_to_ipa`
 
 ## 许可
 

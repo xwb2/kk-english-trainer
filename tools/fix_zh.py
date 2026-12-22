@@ -12,7 +12,7 @@
 import json
 import os
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # 项目根（脚本在 tools/ 下）
 WORDS_FILE = os.path.join(HERE, 'data', 'words.json')
 
 FIX = {
