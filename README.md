@@ -5,6 +5,14 @@
 
 > 国内教材标 **DJ 音标**（英式），想学美式发音要用 **KK 音标**。这个工具**两个都显示**——教材怎么写、怎么读，一眼对上。不联网也能练。
 
+## ⬇ 直接下载（不会用 git 也能装）
+
+1. 点 **[下载 kk-english-trainer.zip](https://github.com/xwb2/kk-english-trainer/releases/latest)**（Release 页里的 zip 附件）
+2. 解压，双击 **`启动.bat`**
+3. 还没装 Python？先装 https://www.python.org/downloads/ （安装时勾 **Add Python to PATH**）
+
+> 只用 Python 标准库，**不用 pip install**。Mac / Linux 用 `python app.py`。
+
 ---
 
 ### 界面
