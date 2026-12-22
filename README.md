@@ -1,58 +1,55 @@
 # KK 音标英语训练台
 
-本地离线的 **KK 音标**（台湾美语教材体系）英语学习小工具：查词、音标、例句、场景对话、发音播放。不联网、不烧 AI 额度。
+离线优先的 **KK 音标**英语训练小工具：查词、音标、例句、场景对话、发音播放，一个 Tk 窗口全包。
 
-大陆英语课本用 DJ 音标，但想学美式发音绕不开 KK。这个工具把 KK 音标、单词例句、场景对话放在一个 Tk 窗口里，点一下就能听。
+> 英语教材多标 DJ 音标，但想学美式发音绕不开 **KK**。这个工具把 KK 音标、词库、场景对话放在本地，不联网也能练。
 
-## 特点
+---
 
-- **KK 音标**：有道美音 IPA 自动转 KK（规则在 `kk.py` 里），带重音标记
-- **离线**：词库、音标缓存都在本地，不依赖网络和 API
-- **场景对话**：按"会议茶歇 / 打电话"等真实场景组织句子
-- **字号可调**：右上角 A+ / A-，或 `Ctrl+=` / `Ctrl+-`
-- **出题 & 复习**：训练模式逐词过，进度存 `data/progress.json`
+## 功能
 
-## 安装说明
+| 模块 | 做什么 |
+|---|---|
+| 练词 + 发音 | 逐词卡片：单词 → KK 音标 → 例句 → 点一下听发音（可慢速） |
+| 表达 + 写作 | 常用句型/短语，带使用场合说明 |
+| 对话扮演 | 5 个真实场景的分角色对话，练开口 |
+| 字号调节 | 右上角 `A+` / `A-`，或 `Ctrl+=` / `Ctrl+-` |
+| 进度 | 训练进度存 `data/progress.json`，下次接着练 |
+
+**词库规模**：57 个核心词（6 个主题）、35 条表达、5 组场景对话。
+
+## 安装 & 运行
 
 ```bash
 pip install -r requirements.txt
 python app.py
 ```
 
-- **Windows**：用系统自带 MCI 播放发音，无需额外依赖；`ffmpeg` 可选（用于慢速播放，会自动 `shutil.which('ffmpeg')` 查找，也可用环境变量 `FFMPEG` 指定）
-- **Linux**：需要 `mpv` 或 `ffplay` 播放音频，安装 `tkinter`（Ubuntu: `sudo apt install python3-tk`）
-- **macOS**：用系统 `afplay`，开箱可用
+Windows 直接双击 `启动.bat`。需要 Python 3.9+（自带 tkinter）。
 
-`requirements.txt` 只列标准库之外的硬依赖；`build_data.py` 额外需要 `eng_to_ipa`。
+- **Windows**：发音走系统 MCI，无需额外依赖；`ffmpeg` 可选（慢速播放用），可用环境变量 `FFMPEG` 指定
+- **Linux**：需要 `mpv` 或 `ffplay` 播放音频；`sudo apt install python3-tk`
+- **macOS**：用系统 `afplay`
 
-## 运行
+## 目录结构
 
-需要 Python 3.9+（自带 tkinter）。
-
-```bash
-python app.py
+```
+app.py           主界面（Tkinter，3 个标签页）
+kk.py            KK 音标转换 + 查询 + 发音
+build_data.py    词库构建脚本（数据源/模板）
+fill_kk.py       批量补音标
+data/words.json        单词库
+data/phrases.json      表达库
+data/scenes.json       场景对话库
+requirements.txt
 ```
 
-Windows 双击 `启动.bat` 也可以。
+## 数据与缓存
 
-## 文件
-
-| 文件 | 作用 |
-|---|---|
-| `app.py` | 主界面（Tkinter） |
-| `kk.py` | KK 音标转换 + 查询（有道 IPA → KK） |
-| `build_data.py` | 重建词库，需要 `eng_to_ipa`（pip install eng-to-ipa） |
-| `fill_kk.py` | 给词库批量补音标 |
-| `data/words.json` | 单词库（含 KK、中文、例句） |
-| `data/phrases.json` | 短语库 |
-| `data/scenes.json` | 场景对话库 |
-（`cache.json` 是本地查询缓存，不随仓库分发，首次运行会自动生成）
-
-## 已知限制
-
-- 依赖 `kk.py` 的有道接口转 KK，断网时用本地缓存 `cache.json`，新词会查不到
-- `build_data.py` 需要额外装 `eng_to_ipa`
-- Tk 界面在 Windows 上最佳；Linux 需装 tk
+- 词库是纯 JSON，**改词库不用改代码**，直接编辑 `data/*.json`
+- 查询缓存 `cache.json`、发音缓存 `voice_cache/`、个人进度 `data/progress.json` 都**不入库**，首次运行自动生成
+- 音标/发音依赖在线词典与 TTS 接口；断网时用本地缓存，新词查不到
+- `build_data.py` 重建词库需要额外安装 `eng_to_ipa`
 
 ## 许可
 
