@@ -186,3 +186,45 @@ def export_word_list(words, path):
         for it in words:
             w.writerow([it.get('word', ''), it.get('pos', '')])
     return len(words)
+
+
+# ---------- 补丁（patch）：别人改过的词，合并回来 ----------
+PATCH_FIELDS = ('kk', 'dj', 'pos', 'example', 'example_zh', 'example_kk', 'cat', 'tip')
+
+
+def apply_patch(existing, patch):
+    """把 patch（list of dict）合并进 existing。
+
+    和 merge_into 的区别：**patch 是「改过的」，应该覆盖原值**（只有空值不覆盖）。
+    patch 里没有的词会被当作新词加进去。
+
+    返回 (合并后列表, 覆盖数, 新增数)。
+    """
+    idx = {str(w.get('word', '')).lower(): w for w in existing}
+    updated = added = 0
+    for it in patch:
+        if not isinstance(it, dict):
+            continue
+        word = str(it.get('word', '')).strip()
+        if not word:
+            continue
+        key = word.lower()
+        cur = idx.get(key)
+        if cur is None:
+            existing.append(dict(it))
+            idx[key] = existing[-1]
+            added += 1
+            continue
+        touched = False
+        for f in PATCH_FIELDS:
+            v = it.get(f)
+            if v is None:
+                continue
+            v = str(v).strip()
+            if v and v != str(cur.get(f, '') or ''):
+                cur[f] = v
+                touched = True
+        if touched:
+            cur['edited'] = True
+            updated += 1
+    return existing, updated, added

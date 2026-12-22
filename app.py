@@ -411,6 +411,8 @@ class App:
         right_grp.pack(side='right')
         self.reg(tk.Button(right_grp, text='⬆ 导出', bg=CARD, fg=MUTED, relief='flat',
                            command=self.export_words, cursor='hand2'), 'body').pack(side='right')
+        self.reg(tk.Button(right_grp, text='📤 导出改动', bg=CARD, fg=MUTED, relief='flat',
+                           command=self.export_patch, cursor='hand2'), 'body').pack(side='right', padx=(0, 8))
         self.reg(tk.Button(right_grp, text='⬇ 导入词表', bg=CARD, fg=FG, relief='flat',
                            command=self.import_words, cursor='hand2'), 'body').pack(side='right', padx=(0, 8))
         # 中间一根竖线分隔「学习」和「词库」
@@ -783,9 +785,14 @@ class App:
     def import_words(self):
         from tkinter import filedialog
         path = filedialog.askopenfilename(
-            title='选一个词表文件（txt / csv）',
-            filetypes=[('词表文件', '*.txt *.csv'), ('所有文件', '*.*')])
+            title='选一个词表文件（txt / csv / json 补丁）',
+            filetypes=[('词表文件', '*.txt *.csv'), ('改错补丁（json）', '*.json'),
+                       ('所有文件', '*.*')])
         if not path:
+            return
+        # .json = 别人改过词的 patch，走覆盖式合并
+        if path.lower().endswith('.json'):
+            self.import_patch(path)
             return
         try:
             import importer
@@ -819,6 +826,24 @@ class App:
             msg += NL * 2 + '有 %d 个词没查到音标（离线或生造词），可以手动补 data/words.json。' % no_kk
         messagebox.showinfo('导入完成', msg)
 
+    def import_patch(self, path):
+        """导入别人做的改错补丁（json）：覆盖式合并进词库。"""
+        try:
+            import importer
+            patch = load_json(path, None)
+            if not isinstance(patch, list):
+                raise ValueError('这个 json 不是补丁文件（应该是一个词条列表）')
+            merged, updated, added = importer.apply_patch(self.words, patch)
+        except Exception as e:
+            messagebox.showerror('导补丁失败', '这个补丁读不出来：' + NL + str(e))
+            return
+        self.words = merged
+        save_json(WORDS_FILE, self.words)
+        self.reload_bank()
+        messagebox.showinfo('补丁已合并',
+                            '改过 %d 条，新增 %d 条。现在词库共 %d 词。'
+                            % (updated, added, len(self.words)))
+
     def export_words(self):
         from tkinter import filedialog
         if not self.words:
@@ -837,6 +862,31 @@ class App:
             messagebox.showerror('导出失败', str(e))
             return
         messagebox.showinfo('导出完成', '已导出 %d 个词到：' % n + NL + path)
+
+    def export_patch(self):
+        """把改过的词（edited=True）导出成 patch 文件，别人可以合并。"""
+        from tkinter import filedialog
+        changed = [w for w in self.words if w.get('edited')]
+        if not changed:
+            messagebox.showinfo('导出改动', '还没有改过任何词。' + NL +
+                                '先在上面的卡片底部点「⚑ 这个词有错？点这里改」修改一个。')
+            return
+        path = filedialog.asksaveasfilename(
+            title='导出改过的词（patch）', defaultextension='.json',
+            initialfile='kk-patch.json',
+            filetypes=[('JSON 补丁', '*.json')])
+        if not path:
+            return
+        data = [{k: w.get(k, '') for k in
+                 ('word', 'kk', 'dj', 'pos', 'example', 'example_zh', 'cat')}
+                for w in changed]
+        try:
+            save_json(path, data)
+        except Exception as e:
+            messagebox.showerror('导出失败', str(e))
+            return
+        messagebox.showinfo('导出完成', '已导出 %d 个改过的词到：' % len(data) + NL + path +
+                            NL * 2 + '把它发给作者，或者自己拿去合并。')
 
     # ---- Tab2 表达 ----
     def build_write(self, p):
