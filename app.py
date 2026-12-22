@@ -20,6 +20,7 @@ PHRASES_FILE = os.path.join(DATA, 'phrases.json')
 STATE_FILE = os.path.join(DATA, 'progress.json')
 SETTINGS_FILE = os.path.join(DATA, 'settings.json')
 
+NL = chr(10)
 BG, FG, MUTED, LINE, ACC = '#1a1a1a', '#f2f2f2', '#b8b8b8', '#3a3a3a', '#e6e6e6'
 CARD = '#242424'
 
@@ -300,6 +301,14 @@ class App:
         self.reg(tk.Button(bar, text='↺ 复习', bg=CARD, fg=MUTED, relief='flat',
                            command=self.review_marked, cursor='hand2'), 'body').pack(side='left')
 
+        # 用的是「省事」设计：导入/导出做成两个小按钮，不占主位
+        self.reg(tk.Button(bar, text='⬇ 导入词表', bg=CARD, fg=FG, relief='flat',
+                           command=self.import_words, cursor='hand2'), 'body'
+                 ).pack(side='right')
+        self.reg(tk.Button(bar, text='⬆ 导出', bg=CARD, fg=MUTED, relief='flat',
+                           command=self.export_words, cursor='hand2'), 'body'
+                 ).pack(side='right', padx=(0, 8))
+
 
         # 卡片 = 可滚动容器，字号调多大都不会把内容挤出窗口
         outer = tk.Frame(p, bg=CARD, highlightbackground=LINE, highlightthickness=1)
@@ -497,6 +506,65 @@ class App:
         save_json(STATE_FILE, self.prog)
         self.reload_bank()
         messagebox.showinfo('复习', '已把 %d 个掌握的词放回队列重新过一遍。' % len(known))
+
+    # ---- 导入 / 导出词表 ----
+    def import_words(self):
+        from tkinter import filedialog
+        path = filedialog.askopenfilename(
+            title='选一个词表文件（txt / csv）',
+            filetypes=[('词表文件', '*.txt *.csv'), ('所有文件', '*.*')])
+        if not path:
+            return
+        try:
+            import importer
+            rows = importer.parse_file(path)
+        except Exception as e:
+            messagebox.showerror('导入失败', '这个文件读不出来：' + NL + str(e))
+            return
+        if not rows:
+            tips = [NL.join([
+                '每行放一个词，格式随意：',
+                '    apple                只有单词',
+                '    apple 苹果            英文 + 中文',
+                '    apple,苹果,水果        再加一列分类'])][0]
+            messagebox.showwarning('没找到单词', '一行都没解析出单词。' + NL + NL + tips)
+            return
+        # 音标要联网补，补的时候别让界面僵住
+        self.root.config(cursor='watch')
+        self.root.update_idletasks()
+        try:
+            new = importer.build_entries(rows)
+        finally:
+            self.root.config(cursor='')
+        merged, added, updated = importer.merge_into(self.words, new)
+        self.words = merged
+        save_json(WORDS_FILE, self.words)
+        self.reload_bank()
+        no_kk = sum(1 for e in new if not e.get('kk'))
+        msg = '文件里 %d 个词：新增 %d，补充 %d 条。' % (len(rows), added, updated)
+        msg += NL + '现在词库共 %d 词。' % len(self.words)
+        if no_kk:
+            msg += NL * 2 + '有 %d 个词没查到音标（离线或生造词），可以手动补 data/words.json。' % no_kk
+        messagebox.showinfo('导入完成', msg)
+
+    def export_words(self):
+        from tkinter import filedialog
+        if not self.words:
+            messagebox.showinfo('导出', '词库是空的，没什么可导出。')
+            return
+        path = filedialog.asksaveasfilename(
+            title='导出成 CSV', defaultextension='.csv',
+            initialfile='kk-words.csv',
+            filetypes=[('CSV 文件', '*.csv')])
+        if not path:
+            return
+        try:
+            import importer
+            n = importer.export_csv(self.words, path)
+        except Exception as e:
+            messagebox.showerror('导出失败', str(e))
+            return
+        messagebox.showinfo('导出完成', '已导出 %d 个词到：' % n + NL + path)
 
     # ---- Tab2 表达 ----
     def build_write(self, p):
