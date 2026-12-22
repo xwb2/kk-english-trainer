@@ -661,6 +661,13 @@ FIX.update({
     'yet': 'adv. 还；仍然；已经',
 })
 
+FIX.update({
+    'big': 'adj. 大的',
+    'very': 'adv. 很；非常',
+    'then': 'adv. 然后；当时；那么',
+    'other': 'adj. 别的；其他的；pron. 其他的人（物）',
+})
+
 
 def main():
     words = json.load(open(WORDS_FILE, encoding='utf-8'))

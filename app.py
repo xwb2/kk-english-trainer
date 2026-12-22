@@ -19,6 +19,7 @@ WORDS_FILE = os.path.join(DATA, 'words.json')
 PHRASES_FILE = os.path.join(DATA, 'phrases.json')
 STATE_FILE = os.path.join(DATA, 'progress.json')
 SETTINGS_FILE = os.path.join(DATA, 'settings.json')
+REPORTS_FILE = os.path.join(DATA, 'reports.json')
 
 NL = chr(10)
 BG, FG, MUTED, LINE, ACC = '#1a1a1a', '#f2f2f2', '#b8b8b8', '#3a3a3a', '#e6e6e6'
@@ -420,6 +421,12 @@ class App:
                            highlightbackground=LINE, highlightthickness=1, cursor='hand2',
                            command=self.say_example_slow), 'body').pack(side='left', padx=6)
 
+        # 词条有问题？点一下记下来（写 data/reports.json，不联网）
+        self.report_btn = tk.Button(card, text='⚑ 这个词有错？点这里报错', bg=CARD, fg='#8a8a8a',
+                                    relief='flat', cursor='hand2', activebackground=CARD,
+                                    command=self.report_word)
+        self.reg(self.report_btn, 'small').pack(pady=(0, 14))
+
         # ---- 听写模式：只放音，输入单词 ----
         self.dict_bar = tk.Frame(card, bg=CARD)
         self.dict_tip = self.reg(tk.Label(self.dict_bar, text='听发音，打出单词：', bg=CARD, fg=MUTED), 'body')
@@ -516,6 +523,8 @@ class App:
                 self.dj_lbl.pack_forget()
 
     def show_card(self):
+        if getattr(self, 'report_btn', None) is not None:
+            self.report_btn.config(text='⚑ 这个词有错？点这里报错', fg='#8a8a8a')
         known = set(self.prog.get('known', []))
         total = len(self.words)
         self.stat.config(text='词库 %d 词   已掌握 %d   剩余 %d'
@@ -627,6 +636,27 @@ class App:
     def say_example_slow(self):
         if self.queue:
             self.say(self.queue[self.idx % len(self.queue)].get('example', ''), True)
+
+    def report_word(self):
+        """把当前词条记到 data/reports.json，供整理词库时复核。"""
+        w = (self.cur_word() or '').strip()
+        if not w:
+            return
+        try:
+            reps = load_json(REPORTS_FILE, [])
+        except Exception:
+            reps = []
+        if not isinstance(reps, list):
+            reps = []
+        if w not in reps:
+            reps.append(w)
+            try:
+                save_json(REPORTS_FILE, reps)
+            except Exception:
+                pass
+        self.report_btn.config(text='已记录 ✓ 谢谢反馈', fg=ACC)
+        self.root.after(1400, lambda: self.report_btn.config(
+            text='⚑ 这个词有错？点这里报错', fg='#8a8a8a'))
 
     def next_card(self):
         if not self.queue:
