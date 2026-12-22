@@ -6,3 +6,4 @@ data/settings.json
 cache.json
 .env
 .venv/
+grab.py

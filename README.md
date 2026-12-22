@@ -6,11 +6,16 @@
 
 ---
 
-![KK 音标英语训练台](docs/screenshot.png)
+### 界面
 
-<i>打开时的单词卡片；点一下/按 Enter 显示释义</i>
+| 练词 + 发音 | 揭示释义 |
+|---|---|
+| ![练词卡片](docs/screenshot.png) | ![揭示释义](docs/screenshot-revealed.png) |
 
----
+| 表达 + 写作 | 对话扮演 |
+|---|---|
+| ![表达库](docs/screenshot-write.png) | ![场景对话](docs/screenshot-talk.png) |
+
 
 ## 功能
 
