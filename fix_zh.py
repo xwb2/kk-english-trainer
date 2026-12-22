@@ -422,6 +422,94 @@ FIX = {
     'a number of': '许多',
 }
 
+FIX.update({
+    'here you are.': '给你；这就是你要的',
+    'get lost': '迷路',
+    'made of': '由……制成',
+    'wake ... up': '叫醒；唤醒',
+    'hang out': '闲逛；常去',
+    'fix up': '修理；修好',
+    'get on with': '与……相处',
+    'even though': '即使；虽然',
+    "father's day": '父亲节（每年六月第三个星期日）',
+    'all of a sudden': '突然',
+    'run after': '追赶',
+    'senior high': '高中',
+    'second floor': '二楼（美）/ 三楼（英）',
+    'just a minute': '等一下',
+})
+
+FIX.update({
+    'what about ...?': '……怎么样？',
+    'have ... in common': '有共同之处',
+    'keep ... to oneself': '保密；保守秘密',
+    'depp': '德普（人名）',
+    'p': 'abbr. 停车场（停车标志）；n. 字母 P',
+    'bring good luck to ...': '给……带来好运',
+})
+
+FIX.update({
+    'inside': 'prep. 在……里面；adv. 在里面；n. 内部',
+    'outside': 'prep. 在……外面；adv. 在外面；n. 外部',
+    'over': 'prep. 在……上方；超过；adv. 结束',
+    'near': 'prep. 在……附近；adj. 近的；adv. 近',
+    'across': 'prep. 穿过；在……对面；adv. 横过',
+    'around': 'prep. 在……周围；大约；adv. 周围',
+    'above': 'prep. 在……上方；超过；adv. 在上面',
+    'below': 'prep. 在……下面；adv. 在下面',
+    'through': 'prep. 穿过；通过；adv. 从头到尾',
+    'between': 'prep. 在……之间',
+    'among': 'prep. 在……之中',
+    'along': 'prep. 沿着；adv. 向前',
+    'behind': 'prep. 在……后面；adv. 在后面',
+    'after': 'prep. 在……之后；conj. 在……以后',
+    'before': 'prep. 在……之前；conj. 在……以前',
+    'since': 'prep. 自从；conj. 因为；自从',
+    'until': 'prep. 直到；conj. 直到……为止',
+    'while': 'conj. 当……的时候；然而',
+    'though': 'conj. 虽然；可是',
+    'whether': 'conj. 是否；不管',
+})
+
+FIX.update({
+    'i': 'pron. 我（主格）',
+    'alice': '爱丽丝（女子名）',
+    'hello': 'int. 喂；你好',
+    'are': 'v. 是（be 的复数形式）',
+    'cd': 'n. 光盘，激光唱片',
+    'bbc': 'abbr. 英国广播公司',
+    'most': 'adj. 最多的；adv. 最；大多数',
+    'they': 'pron. 他们；她们；它们',
+    'lot': 'n. 许多；一批',
+    'pal': 'n. 朋友，伙伴',
+})
+
+FIX.update({
+    'old': 'adj. 旧的；老的；年老的',
+    'favorite': 'adj. 最喜欢的；n. 特别喜欢的人（或物）',
+    'or': 'conj. 或者；否则',
+    'more': 'adj. 更多的；adv. 更；更多',
+    'blond': 'adj. 金发的；n. 金发白人',
+    'another': 'det. 另一个；再一个',
+    'online': 'adj. 在线的；联网的；adv. 在线地',
+    'than': 'conj. 比（用于比较级）',
+    'wild': 'adj. 野生的；狂热的；n. 荒野',
+    'indian': 'adj. 印度的；印第安人的；n. 印度人；印第安人',
+    'haunted': 'adj. 闹鬼的；常出现鬼的',
+    'teenage': 'adj. 青少年的（13-19 岁）',
+    'responsible': 'adj. 有责任的；负责的',
+    'lower': 'adj. 较低的；v. 降低',
+    'kg': 'abbr. 千克，公斤',
+    'we will': '我们将；我们将会',
+    'go boating': '去划船',
+})
+
+FIX.update({
+    'airport': 'n. 机场，航空站',
+    'connect ... with': '把……与……连接起来',
+    'mark': 'n. 标记；痕迹；v. 做记号',
+})
+
 
 def main():
     words = json.load(open(WORDS_FILE, encoding='utf-8'))
