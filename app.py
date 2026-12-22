@@ -132,6 +132,68 @@ def speak_async(content, rate, on_done=None):
 
 
 # ---------------- 主程序 ----------------
+
+def edit_word(parent, app, it):
+    """弹出编辑框：发现词条有错，直接改好存回词库。
+
+    只改 app.words 里那一条（按 word 匹配），保存走 app._after_edit()。
+    """
+    top = tk.Toplevel(parent)
+    top.title('修改词条 · %s' % it.get('word', ''))
+    top.configure(bg=BG)
+    top.resizable(False, False)
+    try:
+        top.transient(parent)
+        top.grab_set()
+    except Exception:
+        pass
+
+    pad = {'padx': 12, 'pady': 6}
+    tk.Label(top, text=it.get('word', ''), bg=BG, fg=FG,
+             font=('Consolas', _sz(20), 'bold')).grid(row=0, column=0, columnspan=2,
+                                                      sticky='w', padx=12, pady=(12, 4))
+    fields = [('word', '单词'), ('kk', 'KK 音标'), ('dj', 'DJ 音标'),
+              ('pos', '中文释义'), ('example', '例句'), ('example_zh', '例句中文')]
+    vars_ = {}
+    for i, (key, label) in enumerate(fields, start=1):
+        tk.Label(top, text=label, bg=BG, fg=MUTED,
+                 font=('Microsoft YaHei UI', _sz(14))).grid(row=i, column=0, sticky='e', **pad)
+        v = tk.StringVar(value=str(it.get(key, '') or ''))
+        w = tk.Entry(top, textvariable=v, bg='#2f2f2f', fg=FG, insertbackground=FG,
+                     relief='flat', width=46)
+        w.grid(row=i, column=1, sticky='w', **pad)
+        vars_[key] = v
+
+    def do_save():
+        changed = False
+        for key, v in vars_.items():
+            new = v.get().strip()
+            old = str(it.get(key, '') or '').strip()
+            if new != old:
+                it[key] = new
+                changed = True
+        if it.get('example') and not it.get('example_zh'):
+            pass  # 允许只有英文例句
+        try:
+            top.grab_release()
+        except Exception:
+            pass
+        top.destroy()
+        app._after_edit(it, changed)
+
+    btns = tk.Frame(top, bg=BG)
+    btns.grid(row=len(fields) + 1, column=1, sticky='e', pady=(4, 12))
+    tk.Button(btns, text='取消', bg=CARD, fg=MUTED, relief='flat', cursor='hand2',
+              command=lambda: (top.grab_release(), top.destroy())).pack(side='right')
+    tk.Button(btns, text='保存修改', bg=ACC, fg='#111', relief='flat', cursor='hand2',
+              command=do_save).pack(side='right', padx=(0, 8))
+    tk.Label(top, text='注意：这条只改你这台电脑上的词库（data/words.json），不影响别人。',
+             bg=BG, fg='#8a8a8a', font=('Microsoft YaHei UI', _sz(12))).grid(
+        row=len(fields) + 2, column=0, columnspan=2, sticky='w', padx=12, pady=(0, 10))
+    top.wait_window(top)
+
+
+
 class App:
     def __init__(self, root):
         self.root = root
@@ -422,7 +484,7 @@ class App:
                            command=self.say_example_slow), 'body').pack(side='left', padx=6)
 
         # 词条有问题？点一下记下来（写 data/reports.json，不联网）
-        self.report_btn = tk.Button(card, text='⚑ 这个词有错？点这里报错', bg=CARD, fg='#8a8a8a',
+        self.report_btn = tk.Button(card, text='⚑ 这个词有错？点这里改', bg=CARD, fg='#8a8a8a',
                                     relief='flat', cursor='hand2', activebackground=CARD,
                                     command=self.report_word)
         self.reg(self.report_btn, 'small').pack(pady=(0, 14))
@@ -524,7 +586,7 @@ class App:
 
     def show_card(self):
         if getattr(self, 'report_btn', None) is not None:
-            self.report_btn.config(text='⚑ 这个词有错？点这里报错', fg='#8a8a8a')
+            self.report_btn.config(text='⚑ 这个词有错？点这里改', fg='#8a8a8a')
         known = set(self.prog.get('known', []))
         total = len(self.words)
         self.stat.config(text='词库 %d 词   已掌握 %d   剩余 %d'
@@ -637,26 +699,48 @@ class App:
         if self.queue:
             self.say(self.queue[self.idx % len(self.queue)].get('example', ''), True)
 
+    def _cur_item(self):
+        if not self.queue:
+            return None
+        return self.queue[self.idx % len(self.queue)]
+
     def report_word(self):
-        """把当前词条记到 data/reports.json，供整理词库时复核。"""
-        w = (self.cur_word() or '').strip()
-        if not w:
+        """发现词条有错？弹出编辑框，可以直接改中文/音标/例句并存回词库。
+
+        改完写 data/words.json（下次启动还在），同时把词记到 data/reports.json
+        当作「有人改过」的线索。
+        """
+        it = self._cur_item()
+        if not it:
+            return
+        edit_word(self.root, self, it)
+
+    def _after_edit(self, it, changed):
+        """编辑框保存后：刷新当前卡片，并把改过的词记一笔。"""
+        if not changed:
+            return
+        it['edited'] = True
+        try:
+            save_json(WORDS_FILE, self.words)
+        except Exception as e:
+            messagebox.showerror('保存失败', str(e))
             return
         try:
             reps = load_json(REPORTS_FILE, [])
-        except Exception:
-            reps = []
-        if not isinstance(reps, list):
-            reps = []
-        if w not in reps:
-            reps.append(w)
-            try:
+            if not isinstance(reps, list):
+                reps = []
+            it['edited'] = True
+            if it.get('word') and it['word'] not in reps:
+                reps.append(it['word'])
                 save_json(REPORTS_FILE, reps)
-            except Exception:
-                pass
-        self.report_btn.config(text='已记录 ✓ 谢谢反馈', fg=ACC)
-        self.root.after(1400, lambda: self.report_btn.config(
-            text='⚑ 这个词有错？点这里报错', fg='#8a8a8a'))
+        except Exception:
+            pass
+        self.show_card()
+        if self.revealed:
+            self.reveal()
+        self.report_btn.config(text='已保存 ✓ 谢谢纠错', fg=ACC)
+        self.root.after(1600, lambda: self.report_btn.config(
+            text='⚑ 这个词有错？点这里改', fg='#8a8a8a'))
 
     def next_card(self):
         if not self.queue:
